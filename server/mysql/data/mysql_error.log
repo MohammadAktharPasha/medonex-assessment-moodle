@@ -1,0 +1,918 @@
+2026-11-25  5:56:37 0 [Note] Starting MariaDB 10.4.28-MariaDB source revision c8f2e9a5c0ac5905f28b050b7df5a9ffd914b7e7 as process 1480
+2026-11-25  5:56:37 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-25  5:56:37 0 [Note] InnoDB: Uses event mutexes
+2026-11-25  5:56:37 0 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2026-11-25  5:56:37 0 [Note] InnoDB: Number of pools: 1
+2026-11-25  5:56:37 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-25  5:56:37 0 [Note] InnoDB: Initializing buffer pool, total size = 256M, instances = 1, chunk size = 128M
+2026-11-25  5:56:37 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-25  5:56:37 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300288
+2026-11-25  5:56:37 0 [Note] InnoDB: Resizing redo log from 2*5242880 to 2*67108864 bytes; LSN=300306
+2026-11-25  5:56:37 0 [Note] InnoDB: Starting to delete and rewrite log files.
+2026-11-25  5:56:37 0 [Note] InnoDB: Setting log file C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ib_logfile101 size to 67108864 bytes
+2026-11-25  5:56:37 0 [Note] InnoDB: Setting log file C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ib_logfile1 size to 67108864 bytes
+2026-11-25  5:56:37 0 [Note] InnoDB: Renaming log file C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ib_logfile101 to C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ib_logfile0
+2026-11-25  5:56:37 0 [Note] InnoDB: New log files created, LSN=300306
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__bookmark.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__bookmark``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__bookmark` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__central_columns.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__central_columns``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__central_columns` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__column_info.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__column_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__column_info` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__designer_settings.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__designer_settings``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__designer_settings` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__export_templates.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__export_templates``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__export_templates` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__favorite.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__favorite``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__favorite` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__history.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__history``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__history` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__navigationhiding.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__navigationhiding``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__navigationhiding` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__pdf_pages.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__pdf_pages``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__pdf_pages` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__recent.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__recent``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__recent` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__relation.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__relation``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__relation` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__savedsearches.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__savedsearches``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__savedsearches` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_coords.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_coords``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_coords` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_info.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_info` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_uiprefs.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_uiprefs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_uiprefs` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__tracking.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__tracking``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__tracking` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__userconfig` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__usergroups.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__usergroups``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__usergroups` because it could not be opened.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__users.ibd' OS error: 203
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__users``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__users` because it could not be opened.
+2026-11-25  5:56:38 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-25  5:56:38 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-25  5:56:38 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-25  5:56:38 0 [Note] InnoDB: Setting file 'C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-25  5:56:38 0 [Note] InnoDB: File 'C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-25  5:56:38 0 [Note] InnoDB: Waiting for purge to start
+2026-11-25  5:56:38 3 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  5:56:38 3 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  5:56:38 3 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  5:56:38 3 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-11-25  5:56:38 3 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  5:56:38 3 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  5:56:38 3 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  5:56:38 0 [Note] InnoDB: 10.4.28 started; log sequence number 300306; transaction id 170
+2026-11-25  5:56:38 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ib_buffer_pool
+2026-11-25  5:56:38 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-25  5:56:38 0 [Note] InnoDB: Buffer pool(s) load completed at 261125  5:56:38
+2026-11-25  5:56:38 0 [Note] Server socket created on IP: '::'.
+2026-11-25  5:56:38 0 [Note] Reading of all Master_info entries succeeded
+2026-11-25  5:56:38 0 [Note] Added new Master_info '' to hash table
+2026-11-25  5:56:38 0 [Note] mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.28-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2026-11-25  5:59:21 0 [Note] mysql\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2026-11-25  5:59:21 0 [Note] Event Scheduler: Purging the queue. 0 events
+2026-11-25  5:59:21 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-11-25  5:59:21 0 [Note] InnoDB: Starting shutdown...
+2026-11-25  5:59:21 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Akthar Pasha\Downloads\MoodleWindowsInstaller-latest-405\server\mysql\data\ib_buffer_pool
+2026-11-25  5:59:21 0 [Note] InnoDB: Buffer pool(s) dump completed at 261125  5:59:21
+2026-11-25  5:59:21 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-25  5:59:21 0 [Note] InnoDB: Shutdown completed; log sequence number 300565; transaction id 171
+2026-11-25  5:59:21 0 [Note] mysql\bin\mysqld.exe: Shutdown complete
+
+2026-11-25  6:15:38 0 [Note] Starting MariaDB 10.4.28-MariaDB source revision c8f2e9a5c0ac5905f28b050b7df5a9ffd914b7e7 as process 24824
+2026-11-25  6:15:38 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-25  6:15:38 0 [Note] InnoDB: Uses event mutexes
+2026-11-25  6:15:38 0 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2026-11-25  6:15:38 0 [Note] InnoDB: Number of pools: 1
+2026-11-25  6:15:38 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-25  6:15:38 0 [Note] InnoDB: Initializing buffer pool, total size = 256M, instances = 1, chunk size = 128M
+2026-11-25  6:15:38 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__bookmark.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__bookmark``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__bookmark` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__central_columns.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__central_columns``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__central_columns` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__column_info.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__column_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__column_info` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__designer_settings.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__designer_settings``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__designer_settings` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__export_templates.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__export_templates``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__export_templates` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__favorite.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__favorite``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__favorite` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__history.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__history``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__history` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__navigationhiding.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__navigationhiding``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__navigationhiding` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__pdf_pages.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__pdf_pages``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__pdf_pages` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__recent.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__recent``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__recent` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__relation.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__relation``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__relation` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__savedsearches.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__savedsearches``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__savedsearches` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_coords.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_coords``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_coords` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_info.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_info` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_uiprefs.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_uiprefs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_uiprefs` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__tracking.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__tracking``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__tracking` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__userconfig` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__usergroups.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__usergroups``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__usergroups` because it could not be opened.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__users.ibd' OS error: 203
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__users``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__users` because it could not be opened.
+2026-11-25  6:15:38 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-25  6:15:38 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-25  6:15:38 0 [Note] InnoDB: Setting file 'C:\Moodle\server\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-25  6:15:38 0 [Note] InnoDB: File 'C:\Moodle\server\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-25  6:15:38 0 [Note] InnoDB: Waiting for purge to start
+2026-11-25  6:15:38 4 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-25  6:15:38 4 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-25  6:15:38 4 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-25  6:15:38 4 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-11-25  6:15:38 4 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-25  6:15:38 4 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-25  6:15:38 4 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-25  6:15:38 0 [Note] InnoDB: 10.4.28 started; log sequence number 300565; transaction id 170
+2026-11-25  6:15:38 0 [Note] InnoDB: Loading buffer pool(s) from C:\Moodle\server\mysql\data\ib_buffer_pool
+2026-11-25  6:15:38 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-25  6:15:38 0 [Note] InnoDB: Buffer pool(s) load completed at 261125  6:15:38
+2026-11-25  6:15:38 0 [Note] Server socket created on IP: '::'.
+2026-11-25  6:15:39 0 [Note] Reading of all Master_info entries succeeded
+2026-11-25  6:15:39 0 [Note] Added new Master_info '' to hash table
+2026-11-25  6:15:39 0 [Note] mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.28-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2026-11-27  5:49:56 0 [Note] Starting MariaDB 10.4.28-MariaDB source revision c8f2e9a5c0ac5905f28b050b7df5a9ffd914b7e7 as process 24904
+2026-11-27  5:49:56 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-11-27  5:49:56 0 [Note] InnoDB: Uses event mutexes
+2026-11-27  5:49:56 0 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2026-11-27  5:49:56 0 [Note] InnoDB: Number of pools: 1
+2026-11-27  5:49:56 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-11-27  5:49:56 0 [Note] InnoDB: Initializing buffer pool, total size = 256M, instances = 1, chunk size = 128M
+2026-11-27  5:49:56 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-11-27  5:49:56 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=17107220
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__bookmark.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__bookmark``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__bookmark` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__central_columns.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__central_columns``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__central_columns` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__column_info.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__column_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__column_info` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__designer_settings.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__designer_settings``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__designer_settings` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__export_templates.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__export_templates``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__export_templates` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__favorite.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__favorite``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__favorite` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__history.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__history``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__history` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__navigationhiding.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__navigationhiding``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__navigationhiding` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__pdf_pages.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__pdf_pages``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__pdf_pages` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__recent.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__recent``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__recent` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__relation.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__relation``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__relation` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__savedsearches.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__savedsearches``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__savedsearches` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_coords.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_coords``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_coords` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_info.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_info` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_uiprefs.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_uiprefs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_uiprefs` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__tracking.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__tracking``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__tracking` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__userconfig` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__usergroups.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__usergroups``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__usergroups` because it could not be opened.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__users.ibd' OS error: 203
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-11-27  5:49:59 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-11-27  5:49:59 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__users``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-11-27  5:49:59 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__users` because it could not be opened.
+2026-11-27  5:49:59 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-11-27  5:49:59 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-11-27  5:49:59 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-11-27  5:49:59 0 [Note] InnoDB: Setting file 'C:\Moodle\server\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-11-27  5:49:59 0 [Note] InnoDB: File 'C:\Moodle\server\mysql\data\ibtmp1' size is now 12 MB.
+2026-11-27  5:49:59 0 [Note] InnoDB: Waiting for purge to start
+2026-11-27  5:49:59 0 [Note] InnoDB: 10.4.28 started; log sequence number 17107229; transaction id 32233
+2026-11-27  5:49:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\Moodle\server\mysql\data\ib_buffer_pool
+2026-11-27  5:49:59 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-11-27  5:49:59 0 [Note] InnoDB: Buffer pool(s) load completed at 261127  5:49:59
+2026-11-27  5:49:59 0 [Note] Server socket created on IP: '::'.
+2026-11-27  5:50:00 0 [Note] Reading of all Master_info entries succeeded
+2026-11-27  5:50:00 0 [Note] Added new Master_info '' to hash table
+2026-11-27  5:50:00 0 [Note] mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.28-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2026-12-08 12:24:21 0 [Note] Starting MariaDB 10.4.28-MariaDB source revision c8f2e9a5c0ac5905f28b050b7df5a9ffd914b7e7 as process 4532
+2026-12-08 12:24:21 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-08 12:24:21 0 [Note] InnoDB: Uses event mutexes
+2026-12-08 12:24:21 0 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2026-12-08 12:24:21 0 [Note] InnoDB: Number of pools: 1
+2026-12-08 12:24:21 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-08 12:24:21 0 [Note] InnoDB: Initializing buffer pool, total size = 256M, instances = 1, chunk size = 128M
+2026-12-08 12:24:21 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-08 12:24:21 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=31934039
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__bookmark.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__bookmark``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__bookmark` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__central_columns.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__central_columns``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__central_columns` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__column_info.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__column_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__column_info` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__designer_settings.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__designer_settings``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__designer_settings` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__export_templates.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__export_templates``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__export_templates` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__favorite.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__favorite``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__favorite` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__history.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__history``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__history` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__navigationhiding.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__navigationhiding``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__navigationhiding` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__pdf_pages.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__pdf_pages``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__pdf_pages` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__recent.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__recent``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__recent` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__relation.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__relation``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__relation` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__savedsearches.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__savedsearches``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__savedsearches` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_coords.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_coords``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_coords` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_info.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_info` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_uiprefs.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_uiprefs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_uiprefs` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__tracking.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__tracking``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__tracking` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__userconfig` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__usergroups.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__usergroups``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__usergroups` because it could not be opened.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__users.ibd' OS error: 203
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-08 12:24:44 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-08 12:24:44 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__users``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-08 12:24:44 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__users` because it could not be opened.
+2026-12-08 12:24:44 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-08 12:24:44 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-08 12:24:44 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-08 12:24:44 0 [Note] InnoDB: Setting file 'C:\Moodle\server\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-08 12:24:44 0 [Note] InnoDB: File 'C:\Moodle\server\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-08 12:24:44 0 [Note] InnoDB: Waiting for purge to start
+2026-12-08 12:24:44 0 [Note] InnoDB: 10.4.28 started; log sequence number 31934048; transaction id 41850
+2026-12-08 12:24:44 0 [Note] InnoDB: Loading buffer pool(s) from C:\Moodle\server\mysql\data\ib_buffer_pool
+2026-12-08 12:24:44 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-08 12:24:45 0 [Note] Server socket created on IP: '::'.
+2026-12-08 12:24:45 0 [Note] InnoDB: Buffer pool(s) load completed at 261208 12:24:45
+2026-12-08 12:24:45 0 [Note] Reading of all Master_info entries succeeded
+2026-12-08 12:24:45 0 [Note] Added new Master_info '' to hash table
+2026-12-08 12:24:45 0 [Note] mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.28-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2026-12-09 20:27:29 0 [Note] Starting MariaDB 10.4.28-MariaDB source revision c8f2e9a5c0ac5905f28b050b7df5a9ffd914b7e7 as process 27752
+2026-12-09 20:27:29 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-09 20:27:29 0 [Note] InnoDB: Uses event mutexes
+2026-12-09 20:27:29 0 [Note] InnoDB: Compressed tables use zlib 1.2.12
+2026-12-09 20:27:29 0 [Note] InnoDB: Number of pools: 1
+2026-12-09 20:27:29 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-09 20:27:29 0 [Note] InnoDB: Initializing buffer pool, total size = 256M, instances = 1, chunk size = 128M
+2026-12-09 20:27:29 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-09 20:27:29 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=34104024
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__bookmark.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__bookmark``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__bookmark` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__central_columns.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__central_columns``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__central_columns` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__column_info.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__column_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__column_info` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__designer_settings.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__designer_settings``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__designer_settings` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__export_templates.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__export_templates``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__export_templates` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__favorite.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__favorite``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__favorite` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__history.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__history``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__history` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__navigationhiding.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__navigationhiding``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__navigationhiding` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__pdf_pages.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__pdf_pages``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__pdf_pages` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__recent.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__recent``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__recent` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__relation.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__relation``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__relation` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__savedsearches.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__savedsearches``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__savedsearches` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_coords.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_coords``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_coords` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_info.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_info``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_info` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__table_uiprefs.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__table_uiprefs``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__table_uiprefs` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__tracking.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__tracking``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__tracking` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__userconfig.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__userconfig``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__userconfig` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__usergroups.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__usergroups``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__usergroups` because it could not be opened.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 3 in a file operation.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: The error means the system cannot find the path specified.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: If you are installing InnoDB, remember that you must create directories yourself, InnoDB does not create them.
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Cannot open datafile for read-only: '.\phpmyadmin\pma__users.ibd' OS error: 203
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Operating system error number 203 in a file operation.
+2026-12-09 20:27:30 0 [Note] InnoDB: Some operating system error numbers are described at https://mariadb.com/kb/en/library/operating-system-error-codes/
+2026-12-09 20:27:30 0 [ERROR] InnoDB: Could not find a valid tablespace file for ``phpmyadmin`.`pma__users``. Please refer to https://mariadb.com/kb/en/innodb-data-dictionary-troubleshooting/ for how to resolve the issue.
+2026-12-09 20:27:30 0 [Warning] InnoDB: Ignoring tablespace for `phpmyadmin`.`pma__users` because it could not be opened.
+2026-12-09 20:27:30 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-09 20:27:30 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-09 20:27:30 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-09 20:27:30 0 [Note] InnoDB: Setting file 'C:\Moodle\server\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-09 20:27:30 0 [Note] InnoDB: File 'C:\Moodle\server\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-09 20:27:30 0 [Note] InnoDB: Waiting for purge to start
+2026-12-09 20:27:30 0 [Note] InnoDB: 10.4.28 started; log sequence number 34104033; transaction id 45042
+2026-12-09 20:27:30 0 [Note] InnoDB: Loading buffer pool(s) from C:\Moodle\server\mysql\data\ib_buffer_pool
+2026-12-09 20:27:30 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-09 20:27:30 0 [Note] Server socket created on IP: '::'.
+2026-12-09 20:27:30 0 [Note] InnoDB: Buffer pool(s) load completed at 261209 20:27:30
+2026-12-09 20:27:30 0 [Note] Reading of all Master_info entries succeeded
+2026-12-09 20:27:30 0 [Note] Added new Master_info '' to hash table
+2026-12-09 20:27:30 0 [Note] C:\Moodle\server\mysql\bin\mysqld.exe: ready for connections.
+Version: '10.4.28-MariaDB'  socket: ''  port: 3306  mariadb.org binary distribution
+2026-12-09 20:28:04 0 [Note] C:\Moodle\server\mysql\bin\mysqld.exe (initiated by: root[root] @ localhost [::1]): Normal shutdown
+2026-12-09 20:28:04 0 [Note] Event Scheduler: Purging the queue. 0 events
+2026-12-09 20:28:04 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-12-09 20:28:04 0 [Note] InnoDB: Starting shutdown...
+2026-12-09 20:28:04 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Moodle\server\mysql\data\ib_buffer_pool
+2026-12-09 20:28:04 0 [Note] InnoDB: Buffer pool(s) dump completed at 261209 20:28:04
+2026-12-09 20:28:07 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-09 20:28:07 0 [Note] InnoDB: Shutdown completed; log sequence number 34104423; transaction id 45561
+2026-12-09 20:28:07 0 [Note] C:\Moodle\server\mysql\bin\mysqld.exe: Shutdown complete
+

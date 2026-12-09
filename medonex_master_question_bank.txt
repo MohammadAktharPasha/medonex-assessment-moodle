@@ -1,0 +1,132 @@
+// ==============================================================================
+// MEDONEX MASTER CLINICAL & COMPLIANCE QUESTION BANK
+// Universal / Common Multi-Domain Assessment Repository
+// Format: Moodle GIFT (Categories & Tagged Difficulty)
+// ==============================================================================
+
+// ------------------------------------------------------------------------------
+// CATEGORY 1: TELEMETRY & CARDIAC MONITORING
+// ------------------------------------------------------------------------------
+$CATEGORY: $course$/Master Question Bank/1. Telemetry & Cardiac
+
+::CARD-01 Atrial Fibrillation Priority:: An adult patient on telemetry suddenly displays an irregularly irregular rhythm with no distinct P-waves and a ventricular rate of 136 bpm. What is the priority nursing interpretation? {
+    =Atrial Fibrillation with Rapid Ventricular Response (RVR)
+    ~Normal Sinus Rhythm with premature atrial contractions (PACs)
+    ~Third-Degree Complete Heart Block
+    ~Monomorphic Ventricular Tachycardia
+}
+
+::CARD-02 Ventricular Tachycardia Emergency:: A telemetry monitor displays wide, bizarre QRS complexes at a rate of 175 bpm. What is the immediate first nursing action? {
+    =Check the patient immediately for responsiveness, pulse, and airway/breathing
+    ~Administer IV Amiodarone 150 mg over 10 minutes
+    ~Silence the monitor alarm and page the cardiology fellow
+    ~Obtain a stat 12-lead ECG while leaving the patient unattended
+}
+
+::CARD-03 PR Interval Measurement:: In standard electrocardiogram (ECG) interpretation, what is the normal reference range for the PR interval in an adult? {
+    =0.12 to 0.20 seconds (3 to 5 small boxes)
+    ~0.04 to 0.08 seconds (1 to 2 small boxes)
+    ~0.24 to 0.36 seconds (6 to 9 small boxes)
+    ~0.40 to 0.50 seconds (10 to 12.5 small boxes)
+}
+
+::CARD-04 Symptomatic Bradycardia:: A telemetry patient exhibits Sinus Bradycardia at 36 bpm, dizziness, diaphoretic skin, and a blood pressure of 82/48 mmHg. What is the first-line medication? {
+    =Atropine 1 mg IV push
+    ~Adenosine 6 mg rapid IV push
+    ~Diltiazem 15 mg IV bolus
+    ~Metoprolol 5 mg slow IV push
+}
+
+
+// ------------------------------------------------------------------------------
+// CATEGORY 2: PHARMACOLOGY & MEDICATION SAFETY
+// ------------------------------------------------------------------------------
+$CATEGORY: $course$/Master Question Bank/2. Pharmacology & Medication Safety
+
+::PHARM-01 High-Alert Insulin Double-Check:: According to the Institute for Safe Medication Practices (ISMP), what safety check is mandatory before administering subcutaneous regular insulin? {
+    =An independent double-check by a second licensed nurse comparing the order, vial, and syringe
+    ~Verifying the patient's room number against the medication label
+    ~Asking the patient if they usually take that exact dose at home
+    ~Checking the blood glucose level only after the insulin has been injected
+}
+
+::PHARM-02 Vancomycin Peak & Trough:: When caring for a patient receiving IV Vancomycin every 12 hours, at what time should the nurse draw the serum trough level? {
+    =Immediately before (within 30 minutes of) initiating the next scheduled dose
+    ~Exactly 1 hour after completing the IV Vancomycin infusion
+    ~At the midpoint between two scheduled doses (6 hours after start)
+    ~Randomly at any time during the patient's 12-hour nursing shift
+}
+
+::PHARM-03 Opioid Respiratory Depression:: A patient receiving continuous PCA morphine has a respiratory rate of 7 breaths/min and is unarousable to sternal rub. What is the immediate antidote to prepare? {
+    =Naloxone (Narcan) IV
+    ~Flumazenil (Romazicon) IV
+    ~Protamine Sulfate IV
+    ~Phytonadione (Vitamin K) IV
+}
+
+
+// ------------------------------------------------------------------------------
+// CATEGORY 3: GENERAL MED-SURG & EMERGENCY NURSING
+// ------------------------------------------------------------------------------
+$CATEGORY: $course$/Master Question Bank/3. Med-Surg & Emergency Nursing
+
+::MEDSURG-01 Sepsis Screening Red Flag:: A post-operative patient exhibits a temperature of 102.4 F (39.1 C), heart rate 118 bpm, respiration 24 bpm, and BP 88/54 mmHg. What clinical bundle must be initiated immediately? {
+    =Hour-1 Sepsis Bundle (draw blood cultures, check lactate, start broad-spectrum IV antibiotics, IV fluids)
+    ~Administer oral acetaminophen and re-evaluate vital signs in 4 hours
+    ~Transfer the patient directly to the radiology suite for a CT abdomen
+    ~Place the patient in reverse Trendelenburg and restrict oral fluid intake
+}
+
+::MEDSURG-02 Acute Stroke FAST Assessment:: A patient admitted for chest pain suddenly develops right-sided facial droop and slurred speech. What is the priority immediate nursing intervention? {
+    =Activate the hospital Acute Stroke Team and note the exact 'last known well' time
+    ~Give 325 mg aspirin orally with a sip of water
+    ~Place the patient in high-Fowler position and start a heparin drip
+    ~Wait 30 minutes to see if the symptoms resolve spontaneously
+}
+
+::MEDSURG-03 Blood Transfusion Reaction:: Ten minutes into a packed red blood cell transfusion, the patient complains of chills, lower back pain, and shortness of breath. What is the immediate first action? {
+    =Stop the blood transfusion immediately and disconnect the tubing from the IV hub
+    ~Slow the infusion rate to 25 mL/hr and administer IV diphenhydramine
+    ~Flush the blood line with 50 mL of Dextrose 5% in water (D5W)
+    ~Call the blood bank to ask if the unit was properly cross-matched
+}
+
+
+// ------------------------------------------------------------------------------
+// CATEGORY 4: HIPAA & PATIENT PRIVACY
+// ------------------------------------------------------------------------------
+$CATEGORY: $course$/Master Question Bank/4. HIPAA & Patient Privacy
+
+::HIPAA-01 Social Media & Clinical Cases:: An RN takes a photograph of a rare wound healing progress on a personal smartphone (with no patient face visible) and posts it on a private nursing Facebook group for educational advice. How does HIPAA classify this? {
+    =A direct violation of HIPAA regulations and patient privacy rules
+    ~Permissible as long as the patient's name and room number are omitted
+    ~Permissible because the post was intended strictly for clinical peer education
+    ~A minor infraction requiring only a verbal warning with no reporting required
+}
+
+::HIPAA-02 Family Inquiries & Password Verification:: A caller identifying as the patient's brother calls the nurse's station requesting clinical updates on an admitted patient. What must the nurse do first? {
+    =Verify the caller's identity and confirm the patient's authorized disclosure code/permission in the EHR
+    ~Provide a brief general condition update as long as specific lab values are not shared
+    ~Transfer the phone call directly to the attending physician's personal cell phone
+    ~Tell the caller all details if they know the patient's date of birth
+}
+
+
+// ------------------------------------------------------------------------------
+// CATEGORY 5: OSHA & WORKPLACE SAFETY
+// ------------------------------------------------------------------------------
+$CATEGORY: $course$/Master Question Bank/5. OSHA & Workplace Safety
+
+::OSHA-01 Accidental Needlestick Protocol:: Following an accidental puncture with a hollow-bore needle used on an HIV/HCV-positive patient, what is the mandatory immediate step? {
+    =Wash the puncture site vigorously with soap and water immediately, then report to Employee Health
+    ~Apply topical bleach to the wound to neutralize bloodborne viruses
+    ~Squeeze and milk the puncture wound vigorously to express contaminated blood
+    ~Wait until the end of the shift to complete an employee occurrence report
+}
+
+::OSHA-02 Hazardous Chemical Spill (SDS):: A bottle of concentrated hospital disinfectant solution spills on the floor. Where should the nurse immediately look for specific cleanup and PPE instructions? {
+    =The facility's Safety Data Sheet (SDS) binder or online SDS database
+    ~The hospital human resources employee handbook
+    ~The package insert of the patient's IV medications
+    ~The Joint Commission National Patient Safety Goals handbook
+}

@@ -1,0 +1,79 @@
+// ========================================================
+// MEDONEX CLINICAL ASSESSMENT ENGINE - SAMPLE QUESTION BANK
+// Format: Moodle GIFT Format (Ready to Import)
+// Category: Novant Health #26-28700 MS/Tele Competency
+// ========================================================
+
+$CATEGORY: $course$/Clinical Competency/Telemetry & EKG
+
+::EKG 01 - Atrial Fibrillation Priority:: An 68-year-old post-op patient develops a sudden irregular heartbeat with absent P-waves and a ventricular rate of 134 bpm on telemetry. What is the priority interpretation? {
+    =Atrial Fibrillation with Rapid Ventricular Response (RVR)
+    ~Normal Sinus Rhythm with frequent PACs
+    ~Third-Degree Complete Heart Block
+    ~Monomorphic Ventricular Tachycardia
+}
+
+::EKG 02 - Ventricular Tachycardia Action:: You observe a wide-complex regular tachycardia at a rate of 170 bpm on the central monitor. What is your immediate nursing action? {
+    =Assess the patient for a pulse, responsiveness, and hemodynamic stability
+    ~Administer IV Adenosine 6mg rapid push immediately
+    ~Call the attending physician before entering the patient room
+    ~Document the rhythm and re-check telemetry in 15 minutes
+}
+
+::EKG 03 - PR Interval Normal Limits:: In adult telemetry monitoring, what is the normal duration of the PR interval? {
+    =0.12 to 0.20 seconds (3 to 5 small boxes)
+    ~0.06 to 0.10 seconds (1.5 to 2.5 small boxes)
+    ~0.24 to 0.36 seconds (6 to 9 small boxes)
+    ~0.40 to 0.52 seconds (10 to 13 small boxes)
+}
+
+::EKG 04 - Sinus Bradycardia with Symptoms:: A patient on telemetry has a heart rate of 38 bpm (Sinus Bradycardia). The patient reports severe dizziness and has a BP of 82/50 mmHg. Which first-line medication is indicated? {
+    =Atropine 1 mg IV push
+    ~Metoprolol 5 mg IV push
+    ~Diltiazem 15 mg IV bolus
+    ~Amiodarone 150 mg IV piggyback
+}
+
+::EKG 05 - Hyperkalemia ECG Signs:: Which ECG finding is characteristically associated with severe acute hyperkalemia (Potassium > 6.5 mEq/L)? {
+    =Tall, peaked, narrow T-waves and widened QRS complex
+    ~Prominent U-waves and ST-segment depression
+    ~Prolonged QT interval and polymorphic VT (Torsades de Pointes)
+    ~Shortened PR interval with delta waves
+}
+
+$CATEGORY: $course$/Compliance & Safety/HIPAA & OSHA
+
+::HIPAA 01 - Permitted Disclosures:: Under HIPAA regulations, under which circumstance is an RN permitted to disclose Protected Health Information (PHI) without prior patient written consent? {
+    =During an acute medical emergency when necessary to prevent serious harm
+    ~When verbally requested by the patient's employer for sick leave validation
+    ~When contacted by local news journalists inquiring about an accident victim
+    ~When discussing patient conditions with friends in the hospital cafeteria
+}
+
+::HIPAA 02 - Password Security:: While working on a busy Med-Surg unit, another nurse asks to borrow your EHR computer login to quickly document a stat medication because they forgot their password. What is the appropriate response? {
+    =Refuse to share your credentials and advise them to contact the hospital IT helpdesk for a password reset
+    ~Allow them to use your login as long as you watch them document
+    ~Write your login credentials on a sticky note and hand it to them
+    ~Log in for them and walk away to attend to another patient
+}
+
+::OSHA 01 - Accidental Needlestick:: An RN sustains an accidental needlestick puncture wound from a contaminated needle after administering insulin to an inpatient. What is the immediate first action? {
+    =Wash the puncture site thoroughly with soap and water immediately
+    ~Immediately report to Employee Health before washing the wound
+    ~Squeeze the wound vigorously to force out contaminated blood
+    ~Apply a tourniquet proximal to the puncture site
+}
+
+::OSHA 02 - Airborne Precautions PPE:: A patient is admitted to a negative-pressure isolation room with suspected active Pulmonary Tuberculosis. Which personal protective equipment (PPE) is mandatory before entering the room? {
+    =A fit-tested NIOSH-certified N95 or PAPR respirator
+    ~A standard surgical paper mask with eye shield
+    ~A clean pair of non-sterile gloves only
+    ~A fluid-resistant gown with sterile gloves
+}
+
+::SAFETY 01 - Emergency RACE Protocol:: In the event of an active fire discovered in a hospital patient room, what does the 'R' in the standard hospital RACE fire safety protocol stand for? {
+    =Rescue / Remove anyone in immediate danger
+    ~Report the fire to the charge nurse
+    ~Run to the nearest fire exit immediately
+    ~Retrieve the nearest fire extinguisher
+}

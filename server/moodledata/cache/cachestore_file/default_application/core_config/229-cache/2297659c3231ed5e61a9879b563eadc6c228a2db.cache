@@ -1,0 +1,5 @@
+a:5:{s:13:"limit_default";s:1:"3";s:15:"message_default";s:277:"<h2>Exam page exit detected</h2>
+<p><strong>You left the exam page.</strong></p>
+<p>During the exam, accessing other tabs, windows, or applications is not allowed. Return to the exam page immediately.</p>
+<p>This occurrence was recorded and will be reviewed by the teacher.</p>";s:9:"sortorder";s:2:"30";s:21:"start_message_default";s:379:"<p>During the entire exam, you must remain on this page and may not switch to other tabs, windows, applications, or programs until you complete and submit the assessment.</p>
+<p>If you leave this page or access another environment during the exam, this action will be recorded by the system, considered a violation of the assessment rules, and sent to the Teacher for review.</p>";s:7:"version";s:10:"2026062400";}

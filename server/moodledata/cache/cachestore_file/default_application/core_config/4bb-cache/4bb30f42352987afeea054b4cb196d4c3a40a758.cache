@@ -1,0 +1,62 @@
+a:4:{s:9:"sortorder";s:3:"101";s:25:"studentcard_back_mustache";s:965:"<table border="0"
+       cellpadding="0"
+       cellspacing="0"
+       width="100%"
+       style="color:#232b38;">
+    <tr>
+        <td width="3%">&nbsp;</td>
+        <td width="64%" valign="top">
+            <div style="font-size:9pt;font-weight:bold;line-height:3mm;">{{title}}</div>
+            <div style="font-size:6.5pt;line-height:3mm;">{{description}}</div>
+        </td>
+        <td width="33%"
+            align="center"
+            valign="middle"
+            style="padding:4mm 3mm 2mm 3mm;">
+            <br><br><br>
+            <img src="{{{qrcode}}}" width="22mm" height="22mm" border="0"/>
+        </td>
+    </tr>
+    <tr>
+        <td width="3%">&nbsp;</td>
+        <td colspan="2" style="font-size:5.6pt;">
+            <h3>{{hashlabel}}:</h3>
+            <div style="font-family:freemono;">{{validationcode}}</div>
+            <a href="{{{verifyurl}}}" style="color:#00427d;text-decoration:none;">{{verifyurl}}</a>
+        </td>
+    </tr>
+</table>
+";s:26:"studentcard_front_mustache";s:1030:"<table border="0"
+       cellpadding="0"
+       cellspacing="0"
+       width="100%"
+       style="font-family:freesans;color:#232b38;">
+    <tr>
+        <td colspan="3"
+            height="12mm"
+            align="center"
+            valign="middle"
+            style="font-size:15pt;font-weight:bold;line-height:12mm;">
+            {{title}}
+        </td>
+    </tr>
+    <tr>
+        <td width="36%"
+            height="39mm"
+            align="center"
+            valign="middle"
+            style="padding:3mm;">
+            <img src="{{{photo}}}" width="28mm" border="0"/>
+        </td>
+        <td width="3%">&nbsp;</td>
+        <td width="61%"
+            height="39mm"
+            style="padding:4mm 4mm 2mm 2mm;font-size:7pt;line-height:4.4mm;">
+            <div style="font-size:12pt;font-weight:bold;line-height:3mm;">{{fullname}}</div>
+            <div>{{email}}</div>
+            <div><b>{{cpflabel}}:</b> {{cpf}}</div>
+            <div><b>{{courselabel}}:</b> {{coursefullname}}</div>
+        </td>
+    </tr>
+</table>
+";s:7:"version";s:10:"2026102600";}

@@ -1,0 +1,17 @@
+a:21:{s:12:"body_default";s:12:"Default body";s:17:"body_default_desc";s:217:"Default body of notification e-mails. You can use the placeholders:
+<ul>
+    <li>{coursename}</li>
+    <li>{quizname}</li>
+    <li>{userid}</li>
+    <li>{username}</li>
+    <li>{event}</li>
+    <li>{reason}</li>
+</ul>";s:17:"body_default_text";s:78:"Course: {coursename}<br>Exam: {quizname}<br>Event: {event}<br>Reason: {reason}";s:15:"email_from_name";s:24:"Proctoring notifications";s:7:"enabled";s:26:"Enable notification system";s:12:"enabled_desc";s:75:"If enabled, this policy can send e-mail notifications based on exam events.";s:22:"event_attempt_finished";s:16:"Attempt finished";s:17:"event_exam_locked";s:32:"Exam blocked by proctoring rules";s:25:"event_suspicious_activity";s:28:"Suspicious activity detected";s:12:"heading_info";s:75:"Sends automatic e-mail notifications based on events detected for students.";s:14:"moment_default";s:20:"Default trigger time";s:30:"moment_default_attemptfinished";s:28:"When the attempt is finished";s:19:"moment_default_desc";s:53:"Defines when notifications should be sent by default.";s:25:"moment_default_examlocked";s:24:"When the exam is blocked";s:19:"moment_default_none";s:25:"Do not send notifications";s:25:"moment_default_suspicious";s:30:"In case of suspicious activity";s:10:"pluginname";s:14:"Notifications ";s:18:"recipients_default";s:44:"Default recipients (comma-separated e-mails)";s:23:"recipients_default_desc";s:88:"List of e-mails that will receive notifications if there is no override at module level.";s:15:"subject_default";s:15:"Default subject";s:20:"subject_default_desc";s:220:"Default subject of notification e-mails. You can use the placeholders:
+<ul>
+    <li>{coursename}</li>
+    <li>{quizname}</li>
+    <li>{userid}</li>
+    <li>{username}</li>
+    <li>{event}</li>
+    <li>{reason}</li>
+</ul>";}
