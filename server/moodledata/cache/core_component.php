@@ -611,6 +611,7 @@ $cache = array (
       'adminer' => 'C:\\Moodle\\server\\moodle/local/adminer',
       'kopere_dashboard' => 'C:\\Moodle\\server\\moodle/local/kopere_dashboard',
       'kopere_proctoring' => 'C:\\Moodle\\server\\moodle/local/kopere_proctoring',
+      'medonex_report' => 'C:\\Moodle\\server\\moodle/local/medonex_report',
     ),
     'h5plib' => 
     array (
@@ -4870,6 +4871,18 @@ $cache = array (
     'local_kopere_proctoring_report_service' => 'C:\\Moodle\\server\\moodle/local/kopere_proctoring/classes/report_service.php',
     'local_kopere_proctoring_unlock_service' => 'C:\\Moodle\\server\\moodle/local/kopere_proctoring/classes/unlock_service.php',
     'local_kopere_proctoring_user_data_repository' => 'C:\\Moodle\\server\\moodle/local/kopere_proctoring/classes/user_data_repository.php',
+    'local_medonex_report\\calculator' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/calculator.php',
+    'local_medonex_report\\hook_callbacks' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/hook_callbacks.php',
+    'local_medonex_report\\observer' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/observer.php',
+    'local_medonex_report\\output\\helper' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/output/helper.php',
+    'local_medonex_report\\pdf\\document' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/pdf/document.php',
+    'local_medonex_report\\pdf\\report' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/pdf/report.php',
+    'local_medonex_report\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/privacy/provider.php',
+    'local_medonex_report\\proctoring' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/proctoring.php',
+    'local_medonex_report_calculator' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/calculator.php',
+    'local_medonex_report_hook_callbacks' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/hook_callbacks.php',
+    'local_medonex_report_observer' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/observer.php',
+    'local_medonex_report_proctoring' => 'C:\\Moodle\\server\\moodle/local/medonex_report/classes/proctoring.php',
     'logstore_database\\helper' => 'C:\\Moodle\\server\\moodle/admin/tool/log/store/database/classes/helper.php',
     'logstore_database\\log\\store' => 'C:\\Moodle\\server\\moodle/admin/tool/log/store/database/classes/log/store.php',
     'logstore_database\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/admin/tool/log/store/database/classes/privacy/provider.php',
@@ -7610,6 +7623,7 @@ $cache = array (
       array (
         'kopere_dashboard' => 'C:\\Moodle\\server\\moodle/local/kopere_dashboard/lib.php',
         'kopere_proctoring' => 'C:\\Moodle\\server\\moodle/local/kopere_proctoring/lib.php',
+        'medonex_report' => 'C:\\Moodle\\server\\moodle/local/medonex_report/lib.php',
       ),
       'h5plib' => 
       array (
@@ -8003,6 +8017,7 @@ $cache = array (
         'adminer' => 'C:\\Moodle\\server\\moodle/local/adminer/settings.php',
         'kopere_dashboard' => 'C:\\Moodle\\server\\moodle/local/kopere_dashboard/settings.php',
         'kopere_proctoring' => 'C:\\Moodle\\server\\moodle/local/kopere_proctoring/settings.php',
+        'medonex_report' => 'C:\\Moodle\\server\\moodle/local/medonex_report/settings.php',
       ),
       'h5plib' => 
       array (
