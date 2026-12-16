@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text>$course$/top/Master Question Bank/1. Telemetry &amp; Cardiac</text></category></question>
+<question type="multichoice">
+<name><text>CARD-05 Normal QRS Duration</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the normal QRS duration in an adult ECG?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>0.06 to 0.10 seconds</text></answer>
+<answer fraction="0" format="html"><text>0.12 to 0.20 seconds</text></answer>
+<answer fraction="0" format="html"><text>0.20 to 0.30 seconds</text></answer>
+<answer fraction="0" format="html"><text>0.36 to 0.44 seconds</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-06 ECG Paper Small Box</text></name>
+<questiontext format="html"><text>&lt;p&gt;On standard ECG paper running at 25 mm/second, how much time does one small box represent?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>0.04 seconds</text></answer>
+<answer fraction="0" format="html"><text>0.20 seconds</text></answer>
+<answer fraction="0" format="html"><text>0.10 seconds</text></answer>
+<answer fraction="0" format="html"><text>0.02 seconds</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-07 Ventricular Fibrillation Response</text></name>
+<questiontext format="html"><text>&lt;p&gt;A patient is unresponsive and pulseless, and the monitor shows ventricular fibrillation. What is the priority action?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Start high-quality CPR and defibrillate as soon as possible</text></answer>
+<answer fraction="0" format="html"><text>Give atropine 1 mg IV push</text></answer>
+<answer fraction="0" format="html"><text>Perform synchronized cardioversion</text></answer>
+<answer fraction="0" format="html"><text>Obtain a 12-lead ECG before acting</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-08 Asystole Management</text></name>
+<questiontext format="html"><text>&lt;p&gt;The monitor shows asystole in a pulseless patient. Which intervention is correct?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Continue CPR and give epinephrine 1 mg IV/IO every 3 to 5 minutes</text></answer>
+<answer fraction="0" format="html"><text>Defibrillate immediately at 200 joules</text></answer>
+<answer fraction="0" format="html"><text>Give atropine 1 mg IV as first-line</text></answer>
+<answer fraction="0" format="html"><text>Give adenosine 6 mg rapid IV push</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-09 Stable SVT Medication</text></name>
+<questiontext format="html"><text>&lt;p&gt;A stable patient in narrow-complex SVT does not convert with vagal maneuvers. What is the first-line medication?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Adenosine 6 mg rapid IV push followed by a saline flush</text></answer>
+<answer fraction="0" format="html"><text>Adenosine 6 mg slow IV push over 5 minutes</text></answer>
+<answer fraction="0" format="html"><text>Epinephrine 1 mg IV push</text></answer>
+<answer fraction="0" format="html"><text>Atropine 0.5 mg IV push</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-10 Third-Degree Heart Block</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which ECG finding is characteristic of third-degree (complete) heart block?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>P waves and QRS complexes occur independently with no relationship</text></answer>
+<answer fraction="0" format="html"><text>The PR interval lengthens progressively until a QRS is dropped</text></answer>
+<answer fraction="0" format="html"><text>A constant PR interval longer than 0.20 seconds with every P wave conducted</text></answer>
+<answer fraction="0" format="html"><text>An irregularly irregular rhythm with no P waves</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-11 First-Degree AV Block</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which finding defines first-degree AV block?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-11</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>A PR interval consistently longer than 0.20 seconds</text></answer>
+<answer fraction="0" format="html"><text>A QRS duration longer than 0.12 seconds</text></answer>
+<answer fraction="0" format="html"><text>A dropped QRS after every third P wave</text></answer>
+<answer fraction="0" format="html"><text>A heart rate below 40 beats per minute</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-12 Inferior Wall MI Leads</text></name>
+<questiontext format="html"><text>&lt;p&gt;ST-segment elevation in leads II, III and aVF indicates injury to which area of the heart?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-12</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Inferior wall</text></answer>
+<answer fraction="0" format="html"><text>Anterior wall</text></answer>
+<answer fraction="0" format="html"><text>Lateral wall</text></answer>
+<answer fraction="0" format="html"><text>Septal wall only</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-13 Hyperkalemia on ECG</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which ECG change is most associated with hyperkalemia?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-13</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Tall, peaked T waves</text></answer>
+<answer fraction="0" format="html"><text>Prominent U waves</text></answer>
+<answer fraction="0" format="html"><text>Shortened PR interval with delta wave</text></answer>
+<answer fraction="0" format="html"><text>ST depression with flattened T waves</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-14 Torsades de Pointes Treatment</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which medication is used to treat torsades de pointes?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-14</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Magnesium sulfate IV</text></answer>
+<answer fraction="0" format="html"><text>Adenosine IV</text></answer>
+<answer fraction="0" format="html"><text>Digoxin IV</text></answer>
+<answer fraction="0" format="html"><text>Verapamil IV</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-15 5-Lead Placement</text></name>
+<questiontext format="html"><text>&lt;p&gt;In a standard 5-lead telemetry system, where is the white (RA) electrode placed?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-15</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Right upper chest, just below the clavicle</text></answer>
+<answer fraction="0" format="html"><text>Left upper chest, just below the clavicle</text></answer>
+<answer fraction="0" format="html"><text>Left lower abdomen</text></answer>
+<answer fraction="0" format="html"><text>Center of the chest at the 4th intercostal space</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-16 Artifact vs True Arrhythmia</text></name>
+<questiontext format="html"><text>&lt;p&gt;The monitor shows a chaotic waveform resembling VF, but the patient is talking and brushing their teeth. What should the nurse do first?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-16</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Assess the patient at the bedside; if alert with a pulse, treat it as artifact and check the leads</text></answer>
+<answer fraction="0" format="html"><text>Defibrillate immediately</text></answer>
+<answer fraction="0" format="html"><text>Call a code without assessing the patient</text></answer>
+<answer fraction="0" format="html"><text>Silence the alarm and continue with other tasks</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-17 Digoxin Toxicity Signs</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which group of findings suggests digoxin toxicity?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-17</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Nausea, visual changes such as yellow-green halos, and bradycardia</text></answer>
+<answer fraction="0" format="html"><text>Tachycardia, hypertension and flushing</text></answer>
+<answer fraction="0" format="html"><text>Hyperglycemia, thirst and polyuria</text></answer>
+<answer fraction="0" format="html"><text>Productive cough and fever</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-18 Holding Digoxin</text></name>
+<questiontext format="html"><text>&lt;p&gt;For an adult patient, below what apical pulse should the nurse usually hold digoxin and notify the provider?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-18</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>60 beats per minute</text></answer>
+<answer fraction="0" format="html"><text>80 beats per minute</text></answer>
+<answer fraction="0" format="html"><text>100 beats per minute</text></answer>
+<answer fraction="0" format="html"><text>40 beats per minute</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-19 Synchronized Cardioversion Indication</text></name>
+<questiontext format="html"><text>&lt;p&gt;Synchronized cardioversion is indicated for which situation?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-19</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Unstable tachycardia with a pulse</text></answer>
+<answer fraction="0" format="html"><text>Pulseless ventricular tachycardia</text></answer>
+<answer fraction="0" format="html"><text>Asystole</text></answer>
+<answer fraction="0" format="html"><text>Pulseless electrical activity</text></answer>
+</question>
+<question type="multichoice">
+<name><text>CARD-20 Normal Adult Heart Rate</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the normal resting heart rate range for an adult?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>CARD-20</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>60 to 100 beats per minute</text></answer>
+<answer fraction="0" format="html"><text>40 to 60 beats per minute</text></answer>
+<answer fraction="0" format="html"><text>100 to 140 beats per minute</text></answer>
+<answer fraction="0" format="html"><text>80 to 120 beats per minute</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/2. Pharmacology &amp; Medication Safety</text></category></question>
+<question type="multichoice">
+<name><text>PHARM-04 Heparin Antidote</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the antidote for heparin overdose?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Protamine sulfate</text></answer>
+<answer fraction="0" format="html"><text>Vitamin K (phytonadione)</text></answer>
+<answer fraction="0" format="html"><text>Naloxone</text></answer>
+<answer fraction="0" format="html"><text>Flumazenil</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-05 Warfarin Monitoring</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which laboratory test is used to monitor warfarin therapy?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>INR (PT/INR)</text></answer>
+<answer fraction="0" format="html"><text>aPTT</text></answer>
+<answer fraction="0" format="html"><text>Platelet count</text></answer>
+<answer fraction="0" format="html"><text>Serum potassium</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-06 Warfarin Reversal</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which medication reverses the effect of warfarin?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Vitamin K (phytonadione)</text></answer>
+<answer fraction="0" format="html"><text>Protamine sulfate</text></answer>
+<answer fraction="0" format="html"><text>Naloxone</text></answer>
+<answer fraction="0" format="html"><text>Acetylcysteine</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-07 Benzodiazepine Reversal</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which medication reverses benzodiazepine over-sedation?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Flumazenil</text></answer>
+<answer fraction="0" format="html"><text>Naloxone</text></answer>
+<answer fraction="0" format="html"><text>Protamine sulfate</text></answer>
+<answer fraction="0" format="html"><text>Atropine</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-08 Acetaminophen Overdose</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the antidote for acetaminophen overdose?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Acetylcysteine</text></answer>
+<answer fraction="0" format="html"><text>Naloxone</text></answer>
+<answer fraction="0" format="html"><text>Activated vitamin K</text></answer>
+<answer fraction="0" format="html"><text>Glucagon</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-09 Patient Identifiers</text></name>
+<questiontext format="html"><text>&lt;p&gt;Before giving any medication, how must the nurse identify the patient?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Use at least two identifiers, such as full name and date of birth</text></answer>
+<answer fraction="0" format="html"><text>Use the room and bed number</text></answer>
+<answer fraction="0" format="html"><text>Ask the patient to confirm their room number</text></answer>
+<answer fraction="0" format="html"><text>Use the name on the door sign</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-10 IV Potassium Chloride</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which is the correct way to give intravenous potassium chloride?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Diluted, as an infusion on an infusion pump</text></answer>
+<answer fraction="0" format="html"><text>Undiluted by rapid IV push</text></answer>
+<answer fraction="0" format="html"><text>By IV push over 1 minute</text></answer>
+<answer fraction="0" format="html"><text>By intramuscular injection</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-11 Rapid-Acting Insulin Onset</text></name>
+<questiontext format="html"><text>&lt;p&gt;Insulin lispro has an onset of about 15 minutes. When should it be given?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-11</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Within about 15 minutes of a meal</text></answer>
+<answer fraction="0" format="html"><text>At bedtime regardless of meals</text></answer>
+<answer fraction="0" format="html"><text>2 hours after a meal</text></answer>
+<answer fraction="0" format="html"><text>Only once a day in the morning without food</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-12 Hypoglycemia Rule of 15</text></name>
+<questiontext format="html"><text>&lt;p&gt;A conscious, alert patient has a blood glucose of 54 mg/dL. What should the nurse do first?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-12</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Give 15 g of fast-acting carbohydrate and recheck glucose in 15 minutes</text></answer>
+<answer fraction="0" format="html"><text>Give the scheduled dose of rapid-acting insulin</text></answer>
+<answer fraction="0" format="html"><text>Withhold all food until the next meal</text></answer>
+<answer fraction="0" format="html"><text>Give a high-protein snack and recheck in 2 hours</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-13 Insulin That Cannot Be Mixed</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which insulin must NOT be mixed in the same syringe with any other insulin?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-13</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Insulin glargine</text></answer>
+<answer fraction="0" format="html"><text>Regular insulin</text></answer>
+<answer fraction="0" format="html"><text>NPH insulin</text></answer>
+<answer fraction="0" format="html"><text>Insulin lispro</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-14 ACE Inhibitor Side Effect</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which side effect commonly causes patients to stop taking ACE inhibitors such as lisinopril?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-14</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Persistent dry cough</text></answer>
+<answer fraction="0" format="html"><text>Hypokalemia</text></answer>
+<answer fraction="0" format="html"><text>Weight gain</text></answer>
+<answer fraction="0" format="html"><text>Hyperglycemia</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-15 Furosemide Monitoring</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which electrolyte should be closely monitored in a patient receiving furosemide?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-15</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Potassium, for hypokalemia</text></answer>
+<answer fraction="0" format="html"><text>Calcium, for hypercalcemia</text></answer>
+<answer fraction="0" format="html"><text>Sodium, for hypernatremia</text></answer>
+<answer fraction="0" format="html"><text>Magnesium, for hypermagnesemia</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-16 Vancomycin Infusion Reaction</text></name>
+<questiontext format="html"><text>&lt;p&gt;During a fast vancomycin infusion, the patient develops flushing and a red rash on the face, neck and upper body. What is the appropriate action?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-16</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Stop or slow the infusion and notify the provider (vancomycin infusion reaction)</text></answer>
+<answer fraction="0" format="html"><text>Increase the infusion rate to finish sooner</text></answer>
+<answer fraction="0" format="html"><text>Give a second dose of vancomycin</text></answer>
+<answer fraction="0" format="html"><text>Ignore it because it is an expected finding</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-17 Do Not Use - Units</text></name>
+<questiontext format="html"><text>&lt;p&gt;According to the Joint Commission &amp;quot;Do Not Use&amp;quot; list, how should &amp;quot;U&amp;quot; for unit be documented?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-17</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Write out the word &amp;quot;unit&amp;quot;</text></answer>
+<answer fraction="0" format="html"><text>Use &amp;quot;IU&amp;quot;</text></answer>
+<answer fraction="0" format="html"><text>Use a lowercase &amp;quot;u&amp;quot;</text></answer>
+<answer fraction="0" format="html"><text>Use &amp;quot;Un&amp;quot;</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-18 Leading and Trailing Zeros</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which dose is written correctly?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-18</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>0.5 mg</text></answer>
+<answer fraction="0" format="html"><text>.5 mg</text></answer>
+<answer fraction="0" format="html"><text>5.0 mg</text></answer>
+<answer fraction="0" format="html"><text>0.50 mg</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-19 Pediatric Dose Calculation</text></name>
+<questiontext format="html"><text>&lt;p&gt;Amoxicillin is ordered at 20 mg/kg/day divided every 12 hours for a child weighing 15 kg. How much is each dose?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-19</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>150 mg</text></answer>
+<answer fraction="0" format="html"><text>300 mg</text></answer>
+<answer fraction="0" format="html"><text>75 mg</text></answer>
+<answer fraction="0" format="html"><text>600 mg</text></answer>
+</question>
+<question type="multichoice">
+<name><text>PHARM-20 IV Rate Calculation</text></name>
+<questiontext format="html"><text>&lt;p&gt;1,000 mL of normal saline is ordered over 8 hours on an infusion pump. What rate should be set?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>PHARM-20</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>125 mL/hour</text></answer>
+<answer fraction="0" format="html"><text>100 mL/hour</text></answer>
+<answer fraction="0" format="html"><text>150 mL/hour</text></answer>
+<answer fraction="0" format="html"><text>80 mL/hour</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/3. Med-Surg &amp; Emergency Nursing</text></category></question>
+<question type="multichoice">
+<name><text>MEDSURG-04 Early Sign of Hypovolemic Shock</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which is usually the earliest sign of hypovolemic shock in a post-operative patient?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Increasing heart rate (tachycardia)</text></answer>
+<answer fraction="0" format="html"><text>Bradycardia</text></answer>
+<answer fraction="0" format="html"><text>Rising blood pressure</text></answer>
+<answer fraction="0" format="html"><text>Warm, flushed skin</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-05 Anaphylaxis First-Line</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the first-line treatment for anaphylaxis in an adult?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Epinephrine IM (1 mg/mL) in the anterolateral thigh</text></answer>
+<answer fraction="0" format="html"><text>Diphenhydramine IV as the only treatment</text></answer>
+<answer fraction="0" format="html"><text>Methylprednisolone IV as the first drug</text></answer>
+<answer fraction="0" format="html"><text>Albuterol nebulizer only</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-06 Chest Tube Continuous Bubbling</text></name>
+<questiontext format="html"><text>&lt;p&gt;Continuous bubbling in the water-seal chamber of a chest drainage system indicates what?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>An air leak in the system</text></answer>
+<answer fraction="0" format="html"><text>Normal function</text></answer>
+<answer fraction="0" format="html"><text>The suction is set too low</text></answer>
+<answer fraction="0" format="html"><text>The tube is clamped</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-07 Chest Tube Tidaling</text></name>
+<questiontext format="html"><text>&lt;p&gt;The water level in the water-seal chamber rises and falls with the patient&amp;apos;s breathing. What does this mean?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>It is expected tidaling and shows the system is patent</text></answer>
+<answer fraction="0" format="html"><text>There is a large air leak</text></answer>
+<answer fraction="0" format="html"><text>The chest tube is blocked</text></answer>
+<answer fraction="0" format="html"><text>The suction chamber is overfilled</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-08 NG Tube Placement</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which method is the most reliable way to confirm initial placement of a blind-inserted nasogastric tube?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>X-ray confirmation</text></answer>
+<answer fraction="0" format="html"><text>Listening for air injected over the stomach</text></answer>
+<answer fraction="0" format="html"><text>The patient being able to speak</text></answer>
+<answer fraction="0" format="html"><text>The color of the drainage alone</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-09 COPD Oxygen Target</text></name>
+<questiontext format="html"><text>&lt;p&gt;For a patient with COPD at risk of CO2 retention, what is the usual target oxygen saturation?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>88% to 92%</text></answer>
+<answer fraction="0" format="html"><text>95% to 100%</text></answer>
+<answer fraction="0" format="html"><text>80% to 85%</text></answer>
+<answer fraction="0" format="html"><text>Exactly 100%</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-10 DKA Initial Priority</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the initial priority treatment for a patient in diabetic ketoacidosis?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>IV fluid replacement with 0.9% sodium chloride</text></answer>
+<answer fraction="0" format="html"><text>A large subcutaneous insulin bolus</text></answer>
+<answer fraction="0" format="html"><text>Fluid restriction</text></answer>
+<answer fraction="0" format="html"><text>Oral glucose</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-11 Hip Precautions</text></name>
+<questiontext format="html"><text>&lt;p&gt;After a posterior-approach total hip replacement, which precaution should the nurse teach?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-11</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Avoid bending the hip beyond 90 degrees</text></answer>
+<answer fraction="0" format="html"><text>Cross the legs when sitting</text></answer>
+<answer fraction="0" format="html"><text>Sit on low chairs and toilets</text></answer>
+<answer fraction="0" format="html"><text>Turn the operated leg inward</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-12 Compartment Syndrome Early Sign</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which is an early sign of compartment syndrome?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-12</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Pain out of proportion to the injury, worse with passive stretch</text></answer>
+<answer fraction="0" format="html"><text>Absent pulse in the limb</text></answer>
+<answer fraction="0" format="html"><text>Warm, pink skin</text></answer>
+<answer fraction="0" format="html"><text>Decreased pain after elevation</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-13 Pulmonary Embolism Signs</text></name>
+<questiontext format="html"><text>&lt;p&gt;A post-operative patient suddenly develops shortness of breath, sharp chest pain and tachycardia. What should the nurse suspect?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-13</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Pulmonary embolism</text></answer>
+<answer fraction="0" format="html"><text>Expected post-operative pain</text></answer>
+<answer fraction="0" format="html"><text>Anxiety only</text></answer>
+<answer fraction="0" format="html"><text>Urinary tract infection</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-14 Adult CPR Rate</text></name>
+<questiontext format="html"><text>&lt;p&gt;What compression rate is recommended for adult CPR?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-14</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>100 to 120 compressions per minute</text></answer>
+<answer fraction="0" format="html"><text>60 to 80 compressions per minute</text></answer>
+<answer fraction="0" format="html"><text>80 to 100 compressions per minute</text></answer>
+<answer fraction="0" format="html"><text>More than 140 compressions per minute</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-15 Compression-Ventilation Ratio</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the compression-to-ventilation ratio for single-rescuer adult CPR?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-15</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>30:2</text></answer>
+<answer fraction="0" format="html"><text>15:2</text></answer>
+<answer fraction="0" format="html"><text>5:1</text></answer>
+<answer fraction="0" format="html"><text>30:1</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-16 Glasgow Coma Scale</text></name>
+<questiontext format="html"><text>&lt;p&gt;A Glasgow Coma Scale score of 8 or less generally indicates what?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-16</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Severe brain injury; protect the airway</text></answer>
+<answer fraction="0" format="html"><text>Mild brain injury</text></answer>
+<answer fraction="0" format="html"><text>Normal neurological function</text></answer>
+<answer fraction="0" format="html"><text>Minor concussion only</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-17 Stage 2 Pressure Injury</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which description matches a Stage 2 pressure injury?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-17</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Partial-thickness skin loss with exposed dermis</text></answer>
+<answer fraction="0" format="html"><text>Intact skin with non-blanchable redness</text></answer>
+<answer fraction="0" format="html"><text>Full-thickness skin loss with visible fat</text></answer>
+<answer fraction="0" format="html"><text>Full-thickness loss with exposed bone or tendon</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-18 Repositioning Frequency</text></name>
+<questiontext format="html"><text>&lt;p&gt;How often should an immobile, bedbound patient generally be repositioned to prevent pressure injuries?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-18</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>At least every 2 hours</text></answer>
+<answer fraction="0" format="html"><text>Once every shift</text></answer>
+<answer fraction="0" format="html"><text>Every 6 hours</text></answer>
+<answer fraction="0" format="html"><text>Only when the patient asks</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-19 Transfusion Monitoring</text></name>
+<questiontext format="html"><text>&lt;p&gt;When is the risk of a serious transfusion reaction highest, so the nurse should stay with the patient?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-19</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>During the first 15 minutes of the transfusion</text></answer>
+<answer fraction="0" format="html"><text>During the last 15 minutes of the transfusion</text></answer>
+<answer fraction="0" format="html"><text>Only after the transfusion is complete</text></answer>
+<answer fraction="0" format="html"><text>24 hours after the transfusion</text></answer>
+</question>
+<question type="multichoice">
+<name><text>MEDSURG-20 Sepsis Fluid Bolus</text></name>
+<questiontext format="html"><text>&lt;p&gt;For sepsis-induced hypotension, what initial crystalloid volume is recommended within the first 3 hours?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>MEDSURG-20</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>30 mL/kg</text></answer>
+<answer fraction="0" format="html"><text>10 mL/kg</text></answer>
+<answer fraction="0" format="html"><text>5 mL/kg</text></answer>
+<answer fraction="0" format="html"><text>60 mL/kg</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/4. HIPAA &amp; Patient Privacy</text></category></question>
+<question type="multichoice">
+<name><text>HIPAA-03 Minimum Necessary Standard</text></name>
+<questiontext format="html"><text>&lt;p&gt;What does the HIPAA &amp;quot;minimum necessary&amp;quot; standard require?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-03</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Use or share only the minimum PHI needed for the purpose</text></answer>
+<answer fraction="0" format="html"><text>Share the full record with anyone on the care team</text></answer>
+<answer fraction="0" format="html"><text>Collect as little information as possible at admission</text></answer>
+<answer fraction="0" format="html"><text>Disclose PHI only once per year</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-04 What Is PHI</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which of the following is protected health information (PHI)?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>A patient&amp;apos;s name together with their diagnosis</text></answer>
+<answer fraction="0" format="html"><text>De-identified aggregate statistics</text></answer>
+<answer fraction="0" format="html"><text>The hospital&amp;apos;s public phone number</text></answer>
+<answer fraction="0" format="html"><text>The staff cafeteria menu</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-05 Breach Notification Timeline</text></name>
+<questiontext format="html"><text>&lt;p&gt;Under HIPAA, affected individuals must be notified of a breach of unsecured PHI within what time frame?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Without unreasonable delay and no later than 60 days after discovery</text></answer>
+<answer fraction="0" format="html"><text>Within 24 hours</text></answer>
+<answer fraction="0" format="html"><text>Within 1 year</text></answer>
+<answer fraction="0" format="html"><text>Only if the patient asks</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-06 Right of Access</text></name>
+<questiontext format="html"><text>&lt;p&gt;Within how many days must a covered entity generally act on a patient&amp;apos;s request to access their records?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>30 days (with one possible 30-day extension)</text></answer>
+<answer fraction="0" format="html"><text>7 days</text></answer>
+<answer fraction="0" format="html"><text>90 days</text></answer>
+<answer fraction="0" format="html"><text>180 days</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-07 Leaving a Workstation</text></name>
+<questiontext format="html"><text>&lt;p&gt;A nurse needs to step away from a computer showing a patient record. What should they do?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Lock the screen or log off</text></answer>
+<answer fraction="0" format="html"><text>Leave it open because they will return soon</text></answer>
+<answer fraction="0" format="html"><text>Turn off only the monitor</text></answer>
+<answer fraction="0" format="html"><text>Ask a visitor to watch it</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-08 Disclosure Without Authorization</text></name>
+<questiontext format="html"><text>&lt;p&gt;For which purposes may PHI be shared without the patient&amp;apos;s written authorization?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Treatment, payment and health care operations</text></answer>
+<answer fraction="0" format="html"><text>Marketing to the patient</text></answer>
+<answer fraction="0" format="html"><text>Posting on social media</text></answer>
+<answer fraction="0" format="html"><text>Sharing with the patient&amp;apos;s employer</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-09 Misdirected Fax</text></name>
+<questiontext format="html"><text>&lt;p&gt;A nurse realizes a fax containing PHI was sent to the wrong number. What should they do?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Report it immediately to the supervisor or privacy officer per policy</text></answer>
+<answer fraction="0" format="html"><text>Ignore it because it was an accident</text></answer>
+<answer fraction="0" format="html"><text>Call the recipient and ask them to keep it</text></answer>
+<answer fraction="0" format="html"><text>Wait to see if anyone complains</text></answer>
+</question>
+<question type="multichoice">
+<name><text>HIPAA-10 Curiosity Access</text></name>
+<questiontext format="html"><text>&lt;p&gt;A staff member looks up a celebrity patient&amp;apos;s record out of curiosity but tells no one. Is this a HIPAA violation?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>HIPAA-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Yes; accessing PHI without a job-related need is a violation</text></answer>
+<answer fraction="0" format="html"><text>No, because the information was not shared</text></answer>
+<answer fraction="0" format="html"><text>No, if the staff member works in the same hospital</text></answer>
+<answer fraction="0" format="html"><text>Only if the celebrity files a complaint</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/5. OSHA &amp; Workplace Safety</text></category></question>
+<question type="multichoice">
+<name><text>OSHA-03 Used Needles</text></name>
+<questiontext format="html"><text>&lt;p&gt;What should be done with a used needle?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-03</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Do not recap it; dispose of it immediately in a sharps container</text></answer>
+<answer fraction="0" format="html"><text>Recap it with two hands before disposal</text></answer>
+<answer fraction="0" format="html"><text>Bend it, then throw it in the trash</text></answer>
+<answer fraction="0" format="html"><text>Place it on the bedside table for later disposal</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-04 Sharps Container</text></name>
+<questiontext format="html"><text>&lt;p&gt;When should a sharps container be replaced?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>When it reaches the fill line (about three-quarters full)</text></answer>
+<answer fraction="0" format="html"><text>Only when it is completely full</text></answer>
+<answer fraction="0" format="html"><text>Once a month regardless of contents</text></answer>
+<answer fraction="0" format="html"><text>When needles stick out of the top</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-05 RACE Fire Response</text></name>
+<questiontext format="html"><text>&lt;p&gt;In the RACE fire response, what is the first step?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Rescue anyone in immediate danger</text></answer>
+<answer fraction="0" format="html"><text>Activate the alarm</text></answer>
+<answer fraction="0" format="html"><text>Contain the fire</text></answer>
+<answer fraction="0" format="html"><text>Extinguish the fire</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-06 PASS Extinguisher</text></name>
+<questiontext format="html"><text>&lt;p&gt;What does PASS stand for when using a fire extinguisher?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Pull, Aim, Squeeze, Sweep</text></answer>
+<answer fraction="0" format="html"><text>Push, Aim, Spray, Stop</text></answer>
+<answer fraction="0" format="html"><text>Pull, Alert, Spray, Shut</text></answer>
+<answer fraction="0" format="html"><text>Point, Aim, Squeeze, Step back</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-07 Safe Patient Handling</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the safest way to move a heavy, dependent patient?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Use a mechanical lift or other assistive device with enough staff</text></answer>
+<answer fraction="0" format="html"><text>Lift alone using back muscles</text></answer>
+<answer fraction="0" format="html"><text>Twist at the waist while lifting</text></answer>
+<answer fraction="0" format="html"><text>Pull the patient by the arms</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-08 Hepatitis B Vaccine</text></name>
+<questiontext format="html"><text>&lt;p&gt;Under OSHA, when must the hepatitis B vaccine be made available to employees with occupational exposure?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>At no cost, within 10 working days of initial assignment</text></answer>
+<answer fraction="0" format="html"><text>Only after an exposure incident</text></answer>
+<answer fraction="0" format="html"><text>Only if the employee pays for it</text></answer>
+<answer fraction="0" format="html"><text>After one year of employment</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-09 Latex Allergy</text></name>
+<questiontext format="html"><text>&lt;p&gt;A patient has a documented latex allergy. What should the nurse do?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Use latex-free gloves and supplies and flag the allergy in the record</text></answer>
+<answer fraction="0" format="html"><text>Use latex gloves but wash hands afterwards</text></answer>
+<answer fraction="0" format="html"><text>Use powdered latex gloves</text></answer>
+<answer fraction="0" format="html"><text>No action is needed for skin contact</text></answer>
+</question>
+<question type="multichoice">
+<name><text>OSHA-10 Escalating Aggression</text></name>
+<questiontext format="html"><text>&lt;p&gt;A visitor is becoming verbally aggressive and threatening. What should the nurse do first?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>OSHA-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Keep a safe distance and an exit route, and call security</text></answer>
+<answer fraction="0" format="html"><text>Move closer and argue back</text></answer>
+<answer fraction="0" format="html"><text>Turn their back and ignore the visitor</text></answer>
+<answer fraction="0" format="html"><text>Physically restrain the visitor alone</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/6. Infection Control &amp; Prevention</text></category></question>
+<question type="multichoice">
+<name><text>INF-01 Most Effective Prevention</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the single most effective way to prevent the spread of infection in healthcare?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-01</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Hand hygiene</text></answer>
+<answer fraction="0" format="html"><text>Wearing a mask at all times</text></answer>
+<answer fraction="0" format="html"><text>Taking antibiotics</text></answer>
+<answer fraction="0" format="html"><text>Daily patient baths</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-02 C. difficile Hand Hygiene</text></name>
+<questiontext format="html"><text>&lt;p&gt;After caring for a patient with C. difficile, how should the nurse clean their hands?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-02</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Wash with soap and water</text></answer>
+<answer fraction="0" format="html"><text>Use alcohol-based hand rub only</text></answer>
+<answer fraction="0" format="html"><text>Use hand lotion</text></answer>
+<answer fraction="0" format="html"><text>No hand hygiene is needed if gloves were worn</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-03 Airborne Precautions</text></name>
+<questiontext format="html"><text>&lt;p&gt;A patient has suspected pulmonary tuberculosis. Which precautions are required?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-03</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Airborne precautions: N95 respirator and a negative-pressure room</text></answer>
+<answer fraction="0" format="html"><text>Droplet precautions: surgical mask only</text></answer>
+<answer fraction="0" format="html"><text>Contact precautions: gown and gloves only</text></answer>
+<answer fraction="0" format="html"><text>Standard precautions only</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-04 Droplet Precautions</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which condition requires droplet precautions?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Influenza</text></answer>
+<answer fraction="0" format="html"><text>Pulmonary tuberculosis</text></answer>
+<answer fraction="0" format="html"><text>MRSA wound infection</text></answer>
+<answer fraction="0" format="html"><text>C. difficile diarrhea</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-05 Donning PPE Order</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the CDC-recommended order for putting on PPE?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Gown, mask or respirator, goggles or face shield, gloves</text></answer>
+<answer fraction="0" format="html"><text>Gloves, gown, mask, goggles</text></answer>
+<answer fraction="0" format="html"><text>Mask, gloves, gown, goggles</text></answer>
+<answer fraction="0" format="html"><text>Goggles, gloves, mask, gown</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-06 Doffing PPE First</text></name>
+<questiontext format="html"><text>&lt;p&gt;In the CDC sequence for removing PPE, which item is usually removed first?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Gloves</text></answer>
+<answer fraction="0" format="html"><text>Mask or respirator</text></answer>
+<answer fraction="0" format="html"><text>Goggles</text></answer>
+<answer fraction="0" format="html"><text>Gown</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-07 Contact Precautions</text></name>
+<questiontext format="html"><text>&lt;p&gt;A patient has an MRSA wound infection. What PPE is required for contact precautions?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Gown and gloves</text></answer>
+<answer fraction="0" format="html"><text>N95 respirator only</text></answer>
+<answer fraction="0" format="html"><text>Surgical mask only</text></answer>
+<answer fraction="0" format="html"><text>No PPE is needed</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-08 Hand Rub Technique</text></name>
+<questiontext format="html"><text>&lt;p&gt;How long should alcohol-based hand rub be applied?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Rub all surfaces until hands are dry, about 20 seconds</text></answer>
+<answer fraction="0" format="html"><text>5 seconds</text></answer>
+<answer fraction="0" format="html"><text>Wipe off with a towel immediately</text></answer>
+<answer fraction="0" format="html"><text>2 minutes, then rinse with water</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-09 Central Line Hub</text></name>
+<questiontext format="html"><text>&lt;p&gt;Before accessing a central line, what should the nurse do to prevent CLABSI?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Scrub the hub with an antiseptic and let it dry</text></answer>
+<answer fraction="0" format="html"><text>Blow on the hub to dry it</text></answer>
+<answer fraction="0" format="html"><text>Access it without cleaning if gloves are worn</text></answer>
+<answer fraction="0" format="html"><text>Rinse the hub with tap water</text></answer>
+</question>
+<question type="multichoice">
+<name><text>INF-10 Urinary Catheter Bag</text></name>
+<questiontext format="html"><text>&lt;p&gt;How should a urinary catheter drainage bag be positioned to prevent CAUTI?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>INF-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Below the level of the bladder and off the floor</text></answer>
+<answer fraction="0" format="html"><text>On the floor beside the bed</text></answer>
+<answer fraction="0" format="html"><text>On the patient&amp;apos;s abdomen</text></answer>
+<answer fraction="0" format="html"><text>Above the bladder on the bed rail</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/7. Patient Safety &amp; National Patient Safety Goals</text></category></question>
+<question type="multichoice">
+<name><text>SAFE-01 Universal Protocol Time-Out</text></name>
+<questiontext format="html"><text>&lt;p&gt;When is the surgical &amp;quot;time-out&amp;quot; performed?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-01</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Immediately before the procedure begins, with the whole team</text></answer>
+<answer fraction="0" format="html"><text>The day before surgery</text></answer>
+<answer fraction="0" format="html"><text>After the incision is made</text></answer>
+<answer fraction="0" format="html"><text>During patient discharge</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-02 Fall Prevention</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which action helps prevent falls for a high-risk patient?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-02</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Bed in the lowest position, wheels locked, call light within reach</text></answer>
+<answer fraction="0" format="html"><text>Raise all four side rails</text></answer>
+<answer fraction="0" format="html"><text>Keep the room dark at night</text></answer>
+<answer fraction="0" format="html"><text>Place the call light out of reach</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-03 Restraint Order Renewal</text></name>
+<questiontext format="html"><text>&lt;p&gt;For an adult restrained for violent or self-destructive behavior, how often must the order be renewed?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-03</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Every 4 hours</text></answer>
+<answer fraction="0" format="html"><text>Every 24 hours</text></answer>
+<answer fraction="0" format="html"><text>Every 8 hours</text></answer>
+<answer fraction="0" format="html"><text>Once per admission</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-04 Suicide Risk Screening</text></name>
+<questiontext format="html"><text>&lt;p&gt;Under the Joint Commission patient safety goal on suicide, which patients must be screened for suicide risk?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Patients treated for behavioral health conditions as their main reason for care</text></answer>
+<answer fraction="0" format="html"><text>Only patients older than 65</text></answer>
+<answer fraction="0" format="html"><text>Only surgical patients</text></answer>
+<answer fraction="0" format="html"><text>Only patients who ask to be screened</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-05 Verbal Orders</text></name>
+<questiontext format="html"><text>&lt;p&gt;When taking a verbal or telephone order, what must the nurse do?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Write down the order and read it back to the prescriber for confirmation</text></answer>
+<answer fraction="0" format="html"><text>Repeat only the drug name</text></answer>
+<answer fraction="0" format="html"><text>Remember it and write it down at the end of the shift</text></answer>
+<answer fraction="0" format="html"><text>Ask another nurse to remember it</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-06 Sentinel Event</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is a sentinel event?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>A patient safety event resulting in death, permanent harm or severe temporary harm</text></answer>
+<answer fraction="0" format="html"><text>Any patient complaint</text></answer>
+<answer fraction="0" format="html"><text>A near miss with no harm</text></answer>
+<answer fraction="0" format="html"><text>A minor medication delay</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-07 SBAR</text></name>
+<questiontext format="html"><text>&lt;p&gt;What does SBAR stand for?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Situation, Background, Assessment, Recommendation</text></answer>
+<answer fraction="0" format="html"><text>Safety, Behavior, Action, Response</text></answer>
+<answer fraction="0" format="html"><text>Situation, Behavior, Alert, Report</text></answer>
+<answer fraction="0" format="html"><text>Symptoms, Background, Assessment, Result</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-08 Clinical Alarms</text></name>
+<questiontext format="html"><text>&lt;p&gt;A patient monitor alarm keeps sounding. What is the correct approach?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Assess the patient and the cause before silencing; never permanently disable the alarm</text></answer>
+<answer fraction="0" format="html"><text>Turn the alarm off for the rest of the shift</text></answer>
+<answer fraction="0" format="html"><text>Lower the volume so it does not disturb others</text></answer>
+<answer fraction="0" format="html"><text>Ignore it if the patient is asleep</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-09 Medication Reconciliation</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is medication reconciliation?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Comparing the patient&amp;apos;s current medications with new orders at each transition of care</text></answer>
+<answer fraction="0" format="html"><text>Counting controlled substances at shift change</text></answer>
+<answer fraction="0" format="html"><text>Ordering medications from the pharmacy</text></answer>
+<answer fraction="0" format="html"><text>Disposing of expired medications</text></answer>
+</question>
+<question type="multichoice">
+<name><text>SAFE-10 Suspected Elder Abuse</text></name>
+<questiontext format="html"><text>&lt;p&gt;A nurse suspects an older patient is being abused. What should the nurse do?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>SAFE-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Report the suspicion according to state law and facility policy</text></answer>
+<answer fraction="0" format="html"><text>Wait for proof before reporting</text></answer>
+<answer fraction="0" format="html"><text>Confront the suspected abuser</text></answer>
+<answer fraction="0" format="html"><text>Do nothing unless the patient asks</text></answer>
+</question>
+<question type="category"><category><text>$course$/top/Master Question Bank/8. Anatomy &amp; Physiology</text></category></question>
+<question type="multichoice">
+<name><text>ANAT-01 Systemic Pump</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which chamber of the heart pumps oxygenated blood to the body?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-01</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Left ventricle</text></answer>
+<answer fraction="0" format="html"><text>Right ventricle</text></answer>
+<answer fraction="0" format="html"><text>Right atrium</text></answer>
+<answer fraction="0" format="html"><text>Left atrium</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-02 Tricuspid Valve</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which valve lies between the right atrium and the right ventricle?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-02</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Tricuspid valve</text></answer>
+<answer fraction="0" format="html"><text>Mitral valve</text></answer>
+<answer fraction="0" format="html"><text>Aortic valve</text></answer>
+<answer fraction="0" format="html"><text>Pulmonic valve</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-03 Pulmonary Artery</text></name>
+<questiontext format="html"><text>&lt;p&gt;What does the pulmonary artery carry?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-03</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Deoxygenated blood from the right ventricle to the lungs</text></answer>
+<answer fraction="0" format="html"><text>Oxygenated blood from the lungs to the left atrium</text></answer>
+<answer fraction="0" format="html"><text>Oxygenated blood to the body</text></answer>
+<answer fraction="0" format="html"><text>Lymph fluid to the heart</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-04 Infant Pulse Check</text></name>
+<questiontext format="html"><text>&lt;p&gt;During CPR on an infant, which pulse should be checked?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-04</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Brachial artery</text></answer>
+<answer fraction="0" format="html"><text>Radial artery</text></answer>
+<answer fraction="0" format="html"><text>Carotid artery</text></answer>
+<answer fraction="0" format="html"><text>Pedal artery</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-05 Infant IM Site</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which muscle is the preferred intramuscular injection site for infants?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-05</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Vastus lateralis</text></answer>
+<answer fraction="0" format="html"><text>Deltoid</text></answer>
+<answer fraction="0" format="html"><text>Dorsogluteal</text></answer>
+<answer fraction="0" format="html"><text>Triceps</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-06 Gas Exchange</text></name>
+<questiontext format="html"><text>&lt;p&gt;Where does gas exchange take place in the lungs?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-06</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Alveoli</text></answer>
+<answer fraction="0" format="html"><text>Bronchi</text></answer>
+<answer fraction="0" format="html"><text>Trachea</text></answer>
+<answer fraction="0" format="html"><text>Pleura</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-07 Insulin Production</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which organ produces insulin?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-07</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Pancreas</text></answer>
+<answer fraction="0" format="html"><text>Liver</text></answer>
+<answer fraction="0" format="html"><text>Kidney</text></answer>
+<answer fraction="0" format="html"><text>Adrenal gland</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-08 Kidney Functional Unit</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the functional unit of the kidney?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-08</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Nephron</text></answer>
+<answer fraction="0" format="html"><text>Neuron</text></answer>
+<answer fraction="0" format="html"><text>Alveolus</text></answer>
+<answer fraction="0" format="html"><text>Glomerular capsule only</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-09 Diaphragm Nerve</text></name>
+<questiontext format="html"><text>&lt;p&gt;Which nerve controls the diaphragm?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-09</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Phrenic nerve</text></answer>
+<answer fraction="0" format="html"><text>Vagus nerve</text></answer>
+<answer fraction="0" format="html"><text>Sciatic nerve</text></answer>
+<answer fraction="0" format="html"><text>Femoral nerve</text></answer>
+</question>
+<question type="multichoice">
+<name><text>ANAT-10 Natural Pacemaker</text></name>
+<questiontext format="html"><text>&lt;p&gt;What is the natural pacemaker of the heart?&lt;/p&gt;</text></questiontext>
+<generalfeedback format="html"><text></text></generalfeedback>
+<defaultgrade>1</defaultgrade><penalty>0</penalty><hidden>0</hidden><idnumber>ANAT-10</idnumber>
+<single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering><showstandardinstruction>0</showstandardinstruction>
+<answer fraction="100" format="html"><text>Sinoatrial (SA) node</text></answer>
+<answer fraction="0" format="html"><text>Atrioventricular (AV) node</text></answer>
+<answer fraction="0" format="html"><text>Bundle of His</text></answer>
+<answer fraction="0" format="html"><text>Purkinje fibers</text></answer>
+</question>
+</quiz>
