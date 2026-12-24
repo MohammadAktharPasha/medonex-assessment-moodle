@@ -6,3 +6,14 @@ sample_reports/
 
 # Office temporary lock files
 ~$*
+
+# Runtime / generated Moodle & server files (new files only; already-tracked files still show changes)
+server/moodledata/sessions/
+server/moodledata/cache/
+server/moodledata/localcache/
+server/moodledata/temp/
+server/tmp/ib*.tmp
+server/mysql/data/ibtmp1
+server/mysql/data/mysql.pid
+server/apache/logs/httpd.pid
+server/php/logs/
