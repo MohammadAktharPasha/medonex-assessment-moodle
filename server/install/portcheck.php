@@ -10,7 +10,7 @@
 	
 	$portchecklog = $partwampp."\install\\portcheck.ini";
 
-	$port = ereg_replace('-', '', $argv[1]);
+	$port = str_replace('-', '', $argv[1]);
 	$werte = substr_count($port, ',');
 	$ports = explode(',', $port);
 	$anzahl = count($ports);
