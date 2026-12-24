@@ -1,0 +1,2 @@
+a:5:{s:13:"limit_default";s:1:"2";s:15:"message_default";s:137:"<h2>You exited fullscreen mode during the exam</h2>
+<p>Return to fullscreen immediately. Repeated exits may block or end the attempt.</p>";s:9:"sortorder";s:2:"20";s:21:"start_message_default";s:68:"<p>You must remain in fullscreen mode during the entire attempt.</p>";s:7:"version";s:10:"2026062400";}

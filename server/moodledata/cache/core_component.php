@@ -605,6 +605,7 @@ $cache = array (
     array (
       'boost' => 'C:\\Moodle\\server\\moodle/theme/boost',
       'classic' => 'C:\\Moodle\\server\\moodle/theme/classic',
+      'medonex' => 'C:\\Moodle\\server\\moodle/theme/medonex',
     ),
     'local' => 
     array (
@@ -696,6 +697,7 @@ $cache = array (
     array (
       'delaybetweenattempts' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/delaybetweenattempts',
       'ipaddress' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/ipaddress',
+      'medonexflags' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags',
       'numattempts' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/numattempts',
       'offlineattempts' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/offlineattempts',
       'openclosedate' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/openclosedate',
@@ -939,14 +941,15 @@ $cache = array (
       array (
         0 => 'delaybetweenattempts',
         1 => 'ipaddress',
-        2 => 'numattempts',
-        3 => 'offlineattempts',
-        4 => 'openclosedate',
-        5 => 'password',
-        6 => 'proctoring',
-        7 => 'seb',
-        8 => 'securewindow',
-        9 => 'timelimit',
+        2 => 'medonexflags',
+        3 => 'numattempts',
+        4 => 'offlineattempts',
+        5 => 'openclosedate',
+        6 => 'password',
+        7 => 'proctoring',
+        8 => 'seb',
+        9 => 'securewindow',
+        10 => 'timelimit',
       ),
     ),
     'mod_scorm' => 
@@ -6233,6 +6236,12 @@ $cache = array (
     'quiz_statistics_quiz_attempt_deleted' => 'C:\\Moodle\\server\\moodle/mod/quiz/report/statistics/classes/quiz_attempt_deleted.php',
     'quizaccess_delaybetweenattempts\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/delaybetweenattempts/classes/privacy/provider.php',
     'quizaccess_ipaddress\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/ipaddress/classes/privacy/provider.php',
+    'quizaccess_medonexflags\\external\\log_event' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/classes/external/log_event.php',
+    'quizaccess_medonexflags\\external\\update_duration' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/classes/external/update_duration.php',
+    'quizaccess_medonexflags\\helper' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/classes/helper.php',
+    'quizaccess_medonexflags\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/classes/privacy/provider.php',
+    'quizaccess_medonexflags\\task\\cleanup_snapshots' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/classes/task/cleanup_snapshots.php',
+    'quizaccess_medonexflags_helper' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/classes/helper.php',
     'quizaccess_numattempts\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/numattempts/classes/privacy/provider.php',
     'quizaccess_offlineattempts\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/offlineattempts/classes/privacy/provider.php',
     'quizaccess_openclosedate\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/openclosedate/classes/privacy/provider.php',
@@ -6495,6 +6504,10 @@ $cache = array (
     'theme_classic\\output\\icon_system_fontawesome' => 'C:\\Moodle\\server\\moodle/theme/classic/classes/output/icon_system_fontawesome.php',
     'theme_classic\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/theme/classic/classes/privacy/provider.php',
     'theme_config' => 'C:\\Moodle\\server\\moodle/lib/classes/output/theme_config.php',
+    'theme_medonex\\hook\\kopere_guard' => 'C:\\Moodle\\server\\moodle/theme/medonex/classes/hook/kopere_guard.php',
+    'theme_medonex\\output\\core_renderer' => 'C:\\Moodle\\server\\moodle/theme/medonex/classes/output/core_renderer.php',
+    'theme_medonex\\output\\home' => 'C:\\Moodle\\server\\moodle/theme/medonex/classes/output/home.php',
+    'theme_medonex\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/theme/medonex/classes/privacy/provider.php',
     'theme_overridden_renderer_factory' => 'C:\\Moodle\\server\\moodle/lib/classes/output/renderer_factory/theme_overridden_renderer_factory.php',
     'tiny_accessibilitychecker\\plugininfo' => 'C:\\Moodle\\server\\moodle/lib/editor/tiny/plugins/accessibilitychecker/classes/plugininfo.php',
     'tiny_accessibilitychecker\\privacy\\provider' => 'C:\\Moodle\\server\\moodle/lib/editor/tiny/plugins/accessibilitychecker/classes/privacy/provider.php',
@@ -7618,6 +7631,7 @@ $cache = array (
       array (
         'boost' => 'C:\\Moodle\\server\\moodle/theme/boost/lib.php',
         'classic' => 'C:\\Moodle\\server\\moodle/theme/classic/lib.php',
+        'medonex' => 'C:\\Moodle\\server\\moodle/theme/medonex/lib.php',
       ),
       'local' => 
       array (
@@ -7676,6 +7690,7 @@ $cache = array (
       ),
       'quizaccess' => 
       array (
+        'medonexflags' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/lib.php',
         'proctoring' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/proctoring/lib.php',
         'seb' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/seb/lib.php',
       ),
@@ -8068,6 +8083,7 @@ $cache = array (
       ),
       'quizaccess' => 
       array (
+        'medonexflags' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/medonexflags/settings.php',
         'proctoring' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/proctoring/settings.php',
         'seb' => 'C:\\Moodle\\server\\moodle/mod/quiz/accessrule/seb/settings.php',
       ),

@@ -3,3 +3,6 @@
 
 # Sample PDF reports with real candidate data (generated locally for review)
 sample_reports/
+
+# Office temporary lock files
+~$*

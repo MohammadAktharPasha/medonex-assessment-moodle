@@ -1,0 +1,282 @@
+// ===================================================================
+// Medonex UI pattern - Raw SCSS (theme_boost "scss")
+// Layout and spacing rules. 4px base: 4 / 8 / 12 / 16 / 20 / 24 / 40.
+// Colours come from pre.scss ($mx-*).
+// ===================================================================
+
+// ---- Main content area: 40px side padding on desktop ----
+@include media-breakpoint-up(md) {
+    #page.drawers .main-inner {
+        padding: 1.5rem 1rem;               // 24px top/bottom
+    }
+}
+@include media-breakpoint-up(lg) {
+    #page.drawers {
+        padding-left: 2rem;                 // 32px even gap beside the menu
+        padding-right: 2rem;
+    }
+}
+
+// ---- Page heading: 30 / 600 / 36px, 6px to the line below ----
+#page-header h1,
+#page-header h1.h2,
+.page-header-headings h1,
+h1.h2 {
+    font-size: 1.875rem;
+    font-weight: 600;
+    line-height: 2.25rem;
+    margin-bottom: 0.375rem;
+}
+#page-header {
+    margin-bottom: 1.5rem;                  // 24px to first card
+}
+
+// ---- Section / block titles: 20 / 600 / 28px ----
+.block .card-title,
+.block h3.card-title,
+.block h5.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.75rem;
+    margin-bottom: 1.5rem;                  // 24px to controls
+}
+
+// ---- Cards / blocks: 16px radius, 24px apart ----
+.card {
+    border-radius: 1rem;
+}
+.block.card,
+#region-main-box .block {
+    margin-bottom: 1.5rem;                  // 24px between section cards
+}
+
+// ---- Content width: about 1089px like the prototype ----
+// Fill the space between the menu and the right edge (no floating gaps),
+// but stop growing on very wide screens.
+#page.drawers .main-inner,
+#page.drawers #topofscroll .main-inner,
+body.limitedwidth #page.drawers .main-inner,
+body.mediumwidth #page.drawers .main-inner,
+.pagelayout-standard #page.drawers .main-inner {
+    max-width: 1600px !important;
+    width: 100%;
+}
+#page-header,
+.header-maxwidth {
+    max-width: none;
+}
+
+// ---- All headings: semibold 600 (no 700) ----
+body h1, body h2, body h3, body h4, body h5, body h6,
+body .h1, body .h2, body .h3, body .h4, body .h5, body .h6,
+body h1.h2 {
+    font-weight: 600;
+}
+
+// ---- Course overview grid: 20px gap, 20px card padding ----
+.course-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    margin-left: 0.625rem !important;       // 20px gap between cards
+    margin-right: 0.625rem !important;
+    .card-body {
+        padding: 1.25rem !important;        // 20px (beats Moodle's p-* utilities)
+    }
+    .card-footer {
+        padding: 0 1.25rem 1.25rem !important;
+        background: transparent;
+        border-top: 0;
+    }
+    .coursename {
+        font-size: 1rem;                    // 16px card title
+        font-weight: 600;
+        line-height: 1.5rem;
+    }
+    .categoryname,
+    .text-muted,
+    .small {
+        font-size: 0.875rem;                // 14px meta
+        line-height: 1.25rem;
+    }
+    .card-img-top,
+    .card-img {
+        border-top-left-radius: calc(1rem - 1px);
+        border-top-right-radius: calc(1rem - 1px);
+    }
+}
+[data-region="paged-content-page"] .col:has(> .course-card) {
+    margin-bottom: 1.25rem !important;      // 20px row gap
+}
+[data-region="paged-content-page"] .row:has(.course-card),
+[data-region="paged-content-page"] .card-deck {
+    margin-left: -0.625rem;
+    margin-right: -0.625rem;
+}
+// List view rows
+.course-listitem {
+    padding: 1rem 1.25rem;
+    .coursename { font-weight: 600; }
+    .categoryname { font-size: 0.875rem; }
+}
+
+// ---- Progress bar: 6px, fully rounded ----
+.progress {
+    height: 0.375rem;
+    border-radius: 999px;
+}
+.progress-bar {
+    border-radius: 999px;
+}
+
+// ---- Filter / search row: 44px controls, 12px gaps ----
+.form-control,
+.custom-select,
+.form-select {
+    border-radius: 0.625rem;
+}
+.form-control:not(textarea):not([type="file"]):not(.form-control-sm),
+.custom-select:not(.custom-select-sm) {
+    min-height: 2.75rem;
+}
+[data-region="filter"] .dropdown,
+[data-region="filter"] .btn,
+[data-region="filter"] input {
+    margin-right: 0.75rem;                  // 12px
+}
+
+// ---- Buttons: 36px, 14 / 500, 8px apart ----
+.btn {
+    font-weight: 500;
+    border-radius: 0.625rem;
+}
+.btn + .btn {
+    margin-left: 0.5rem;
+}
+
+// ---- Meta text: 14px ----
+.small,
+small,
+.dimmed_text {
+    font-size: 0.875rem;
+}
+
+// ---- Left drawer (course index): 15px items, 44px rows ----
+.drawer .courseindex-item,
+.courseindex .courseindex-link {
+    font-size: 0.9375rem;
+}
+.courseindex .courseindex-item {
+    min-height: 2.75rem;
+    align-items: center;
+}
+
+// ---- Primary nav in top bar: 15px, medium when active ----
+.primary-navigation .nav-link {
+    font-size: 0.9375rem;
+}
+.primary-navigation .nav-link.active {
+    font-weight: 500;
+}
+
+// ---- Icon tiles (activity icons): 12px radius ----
+.activityiconcontainer {
+    border-radius: 0.75rem;
+}
+
+// ===================================================================
+// LEFT SIDEBAR MENU (desktop, 992px and wider)
+// Moves Moodle's top menu (Home, Dashboard, My courses, Site admin...)
+// into a fixed 256px column on the left, like the prototype.
+// Phones/tablets keep Moodle's normal hamburger menu.
+// ===================================================================
+// Width comes from a CSS variable so the user can drag-resize it (javascript in the head).
+$medonex-sidebar: var(--mx-sidebar-w, 256px);
+
+@include media-breakpoint-up(lg) {
+    .primary-navigation {
+        position: fixed;
+        top: $navbar-height;
+        left: 0;
+        bottom: 0;
+        width: $medonex-sidebar;
+        padding: 0.75rem;                   // 12px
+        background-color: $white;
+        border-right: 1px solid $border-color;
+        overflow-y: auto;
+        z-index: $zindex-fixed - 1;         // just under the top bar
+
+        // The container is full height, so Moodle never folds items into "More".
+        .navigation,
+        .moremenu {
+            height: 100%;
+        }
+        .navbar-nav,
+        .more-nav {
+            flex-direction: column;
+            flex-wrap: nowrap;
+            align-items: stretch;
+            height: auto;
+        }
+        .nav-item {
+            width: 100%;
+        }
+        .navigation .nav-link,
+        .moremenu .nav-link {
+            display: flex;
+            align-items: center;
+            height: 2.5rem;                 // 40px item
+            margin-bottom: 0.25rem;         // + 4px = 44px rows
+            padding: 0 0.75rem;             // 12px
+            border: 0 !important;
+            border-radius: 0.625rem;        // 10px
+            font-size: 0.9375rem;           // 15px
+            font-weight: 400;
+            color: $mx-nav-text;
+            &:hover,
+            &:focus {
+                background-color: $mx-muted;
+            }
+            &.active {
+                background-color: $mx-accent;
+                color: $mx-primary-dark;
+                font-weight: 500;
+            }
+        }
+        .dropdown-menu {
+            position: static !important;
+            transform: none !important;
+            box-shadow: none;
+            border: 0;
+            padding-left: 0.75rem;
+        }
+    }
+
+    // Brand in the top bar lines up with the sidebar
+    .navbar .navbar-brand {
+        min-width: calc(#{$medonex-sidebar} - 1rem);
+    }
+
+    // Push the page right of the sidebar
+    // Only on pages that actually show the menu (not login, secure quiz, popups)
+    body:has(.primary-navigation) #page.drawers {
+        margin-left: $medonex-sidebar;
+    }
+    body:has(.primary-navigation).drawer-open-left #page.drawers,
+    body:has(.primary-navigation) #page.drawers.show-drawer-left {
+        margin-left: calc(#{$medonex-sidebar} + #{$drawer-left-width});
+    }
+
+    // Course index drawer opens next to the sidebar, not on top of it
+    .drawer.drawer-left:not(.drawer-primary).show {
+        left: $medonex-sidebar;
+    }
+    .drawer-toggles .drawer-left-toggle {
+        left: $medonex-sidebar;
+    }
+
+    // Footer / sticky footer start after the sidebar
+    body:has(.primary-navigation) #page-footer,
+    body:has(.primary-navigation) .stickyfooter {
+        margin-left: $medonex-sidebar;
+    }
+}

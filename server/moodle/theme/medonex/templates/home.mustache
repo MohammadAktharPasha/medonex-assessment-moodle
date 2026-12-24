@@ -1,0 +1,524 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+}}
+{{!
+    @template theme_medonex/home
+
+    Medonex home: welcome heading, course overview cards and upcoming activities.
+
+    Example context (json):
+    {
+        "welcome": "Welcome back, Sam Doe",
+        "total": 1, "counttext": "1 course", "hascourses": true,
+        "courses": [{"id": 2, "name": "Course", "searchname": "course", "category": "Category 1",
+            "categoryid": 1, "url": "#", "icon": "fa-brain", "hasprogress": true, "progress": 100,
+            "progresstext": "100% complete", "progresslabel": "Progress in Course", "complete": true,
+            "actionslabel": "Actions for Course", "openlabel": "Open course: Course",
+            "hasmenu": true, "menu": [{"label": "View gradebook", "url": "#"}]}],
+        "categories": [{"id": 1, "name": "Category 1"}],
+        "canmanage": true, "cancreate": true, "manageurl": "#", "createurl": "#",
+        "hasactivities": true,
+        "activities": [{"name": "Quiz closes", "url": "#", "meta": "Assessment deadline · Course",
+            "icon": "fa-clipboard-check", "when": "In 2 days", "time": "5:00 PM", "days": 2, "urgent": true}]
+    }
+}}
+<div class="mx-home" id="mx-home-{{uniqid}}"
+     data-str-of="{{#str}}xofncourses, theme_medonex{{/str}}"
+     data-str-count="{{counttext}}">
+
+    <header class="mx-welcome">
+        <h1 class="mx-welcome-title">{{welcome}}</h1>
+        <p class="mx-welcome-sub">{{welcomesub}}</p>
+    </header>
+
+    {{#isdashboard}}
+    {{! ===== My numbers ===== }}
+    <ul class="mx-kpis">
+        {{#kpis}}
+        <li class="mx-kpi">
+            <span class="mx-tile" aria-hidden="true"><i class="fa-solid {{icon}}"></i></span>
+            <div class="mx-kpi-text">
+                <div class="mx-kpi-label">{{label}}</div>
+                <div class="mx-kpi-value">{{value}}</div>
+                <div class="mx-kpi-hint">{{hint}}</div>
+            </div>
+        </li>
+        {{/kpis}}
+    </ul>
+
+    {{#isadmin}}
+    {{! ===== Admin: reports and tools ===== }}
+    {{#hasquicklinks}}
+    <nav class="mx-quicklinks" aria-label="{{#str}}reportsandtools, theme_medonex{{/str}}">
+        {{#quicklinks}}
+        <a class="btn mx-btn-outline" href="{{url}}"><i class="fa-solid {{icon}}" aria-hidden="true"></i> {{label}}</a>
+        {{/quicklinks}}
+    </nav>
+    {{/hasquicklinks}}
+
+    {{! ===== Admin: courses and tests ===== }}
+    <section class="mx-section" aria-labelledby="mx-cs-{{uniqid}}">
+        <div class="mx-section-head">
+            <div>
+                <h2 class="mx-section-title" id="mx-cs-{{uniqid}}">{{#str}}coursesummary, theme_medonex{{/str}}</h2>
+                <div class="mx-section-sub">{{#str}}coursesummarysub, theme_medonex{{/str}}</div>
+            </div>
+        </div>
+        {{#hascoursestats}}
+        <div class="mx-results-wrap">
+            <table class="mx-results">
+                <thead>
+                    <tr>
+                        <th scope="col">{{#str}}colcourse, theme_medonex{{/str}}</th>
+                        <th scope="col" class="mx-num">{{#str}}colenrolled, theme_medonex{{/str}}</th>
+                        <th scope="col" class="mx-num">{{#str}}coltests, theme_medonex{{/str}}</th>
+                        <th scope="col" class="mx-num">{{#str}}colattempts, theme_medonex{{/str}}</th>
+                        <th scope="col" class="mx-num">{{#str}}colaverage, theme_medonex{{/str}}</th>
+                        <th scope="col" class="mx-num">{{#str}}colpassrate, theme_medonex{{/str}}</th>
+                        <th scope="col"><span class="sr-only">{{#str}}reportsandtools, theme_medonex{{/str}}</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#coursestats}}
+                    <tr>
+                        <td>
+                            <a class="mx-res-test" href="{{url}}">{{name}}</a>
+                            {{#hidden}}<span class="mx-pill is-muted">{{#str}}hiddencourse, theme_medonex{{/str}}</span>{{/hidden}}
+                        </td>
+                        <td class="mx-num">{{enrolled}}</td>
+                        <td class="mx-num">{{tests}}</td>
+                        <td class="mx-num">{{attempts}}</td>
+                        <td class="mx-num">{{average}}</td>
+                        <td class="mx-num">{{passrate}}</td>
+                        <td class="mx-res-action">
+                            <a class="mx-open" href="{{participantsurl}}">{{#str}}participants, theme_medonex{{/str}}</a>
+                            <a class="mx-open" href="{{gradesurl}}">{{#str}}grades, theme_medonex{{/str}} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                        </td>
+                    </tr>
+                    {{/coursestats}}
+                </tbody>
+            </table>
+        </div>
+        {{/hascoursestats}}
+        {{^hascoursestats}}
+        <div class="mx-empty">
+            <i class="fa-solid fa-book-open mx-empty-icon" aria-hidden="true"></i>
+            <div class="mx-empty-title">{{#str}}nocourses, theme_medonex{{/str}}</div>
+        </div>
+        {{/hascoursestats}}
+    </section>
+
+    {{! ===== Admin: latest results from all candidates ===== }}
+    <section class="mx-section" aria-labelledby="mx-lr-{{uniqid}}">
+        <div class="mx-section-head">
+            <div>
+                <h2 class="mx-section-title" id="mx-lr-{{uniqid}}">{{#str}}latestresults, theme_medonex{{/str}}</h2>
+                <div class="mx-section-sub">{{#str}}latestresultssub, theme_medonex{{/str}}</div>
+            </div>
+        </div>
+        {{#hasresults}}
+        <div class="mx-results-wrap">
+            <table class="mx-results">
+                <thead>
+                    <tr>
+                        <th scope="col">{{#str}}resultcandidate, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resulttest, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resultdate, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resultscore, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resultstatus, theme_medonex{{/str}}</th>
+                        <th scope="col"><span class="sr-only">{{#str}}report, theme_medonex{{/str}}</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#results}}
+                    <tr>
+                        <td><a class="mx-res-test" href="{{candidateurl}}">{{candidate}}</a></td>
+                        <td>
+                            <div>{{test}}</div>
+                            <div class="mx-res-course">{{course}}</div>
+                        </td>
+                        <td class="mx-res-date">{{date}}</td>
+                        <td>
+                            {{#hasscore}}
+                            <div class="mx-res-score">{{score}}</div>
+                            <div class="progress mx-res-bar" aria-hidden="true"><div class="progress-bar" style="width: {{scorevalue}}%"></div></div>
+                            {{/hasscore}}
+                            {{^hasscore}}<span class="mx-res-muted">–</span>{{/hasscore}}
+                        </td>
+                        <td>
+                            {{#ispassed}}<span class="mx-pill is-pass">{{#str}}passed, theme_medonex{{/str}}</span>{{/ispassed}}
+                            {{#isfailed}}<span class="mx-pill is-fail">{{#str}}notpassed, theme_medonex{{/str}}</span>{{/isfailed}}
+                            {{#noresult}}<span class="mx-res-muted">–</span>{{/noresult}}
+                        </td>
+                        <td class="mx-res-action">
+                            <a class="mx-open" href="{{url}}">{{linklabel}} <i class="fa-solid {{linkicon}}" aria-hidden="true"></i></a>
+                        </td>
+                    </tr>
+                    {{/results}}
+                </tbody>
+            </table>
+        </div>
+        {{/hasresults}}
+        {{^hasresults}}
+        <div class="mx-empty">
+            <i class="fa-solid fa-clipboard-list mx-empty-icon" aria-hidden="true"></i>
+            <div class="mx-empty-title">{{#str}}noattemptsyet, theme_medonex{{/str}}</div>
+            <div class="mx-empty-sub">{{#str}}noattemptsyethelp, theme_medonex{{/str}}</div>
+        </div>
+        {{/hasresults}}
+    </section>
+    {{/isadmin}}
+
+    {{#iscandidate}}
+    {{! ===== My test results ===== }}
+    <section class="mx-section" aria-labelledby="mx-tr-{{uniqid}}">
+        <div class="mx-section-head">
+            <div>
+                <h2 class="mx-section-title" id="mx-tr-{{uniqid}}">{{#str}}myresults, theme_medonex{{/str}}</h2>
+                <div class="mx-section-sub">{{#str}}myresultssub, theme_medonex{{/str}}</div>
+            </div>
+            <div class="mx-section-actions">
+                {{#myresultsurl}}<a class="btn mx-btn-outline" href="{{myresultsurl}}">{{#str}}viewallresults, theme_medonex{{/str}}</a>{{/myresultsurl}}
+                {{#allreportsurl}}<a class="btn mx-btn-outline" href="{{allreportsurl}}">{{#str}}allcandidatereports, theme_medonex{{/str}}</a>{{/allreportsurl}}
+            </div>
+        </div>
+        {{#hasresults}}
+        <div class="mx-results-wrap">
+            <table class="mx-results">
+                <thead>
+                    <tr>
+                        <th scope="col">{{#str}}resulttest, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resultdate, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resultscore, theme_medonex{{/str}}</th>
+                        <th scope="col">{{#str}}resultstatus, theme_medonex{{/str}}</th>
+                        <th scope="col"><span class="sr-only">{{#str}}report, theme_medonex{{/str}}</span></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#results}}
+                    <tr>
+                        <td>
+                            <div class="mx-res-test">{{test}}</div>
+                            <div class="mx-res-course">{{course}}</div>
+                        </td>
+                        <td class="mx-res-date">{{date}}</td>
+                        <td>
+                            {{#hasscore}}
+                            <div class="mx-res-score">{{score}}</div>
+                            <div class="progress mx-res-bar" aria-hidden="true"><div class="progress-bar" style="width: {{scorevalue}}%"></div></div>
+                            {{/hasscore}}
+                            {{^hasscore}}<span class="mx-res-muted">{{#str}}scorehidden, theme_medonex{{/str}}</span>{{/hasscore}}
+                        </td>
+                        <td>
+                            {{#ispassed}}<span class="mx-pill is-pass">{{#str}}passed, theme_medonex{{/str}}</span>{{/ispassed}}
+                            {{#isfailed}}<span class="mx-pill is-fail">{{#str}}notpassed, theme_medonex{{/str}}</span>{{/isfailed}}
+                            {{#noresult}}<span class="mx-res-muted">–</span>{{/noresult}}
+                        </td>
+                        <td class="mx-res-action">
+                            {{#url}}<a class="mx-open" href="{{url}}"><i class="fa-solid {{linkicon}}" aria-hidden="true"></i> {{linklabel}}</a>{{/url}}
+                        </td>
+                    </tr>
+                    {{/results}}
+                </tbody>
+            </table>
+        </div>
+        {{/hasresults}}
+        {{^hasresults}}
+        <div class="mx-empty">
+            <i class="fa-solid fa-clipboard-list mx-empty-icon" aria-hidden="true"></i>
+            <div class="mx-empty-title">{{#str}}noresults, theme_medonex{{/str}}</div>
+            <div class="mx-empty-sub">{{#str}}noresultshelp, theme_medonex{{/str}}</div>
+        </div>
+        {{/hasresults}}
+    </section>
+
+    {{! ===== Course progress ===== }}
+    {{#hasprogressrows}}
+    <section class="mx-section" aria-labelledby="mx-cp-{{uniqid}}">
+        <div class="mx-section-head">
+            <div>
+                <h2 class="mx-section-title" id="mx-cp-{{uniqid}}">{{#str}}courseprogress, theme_medonex{{/str}}</h2>
+                <div class="mx-section-sub">{{#str}}courseprogresssub, theme_medonex{{/str}}</div>
+            </div>
+        </div>
+        <ul class="mx-progresslist">
+            {{#progressrows}}
+            <li class="mx-prow">
+                <a class="mx-prow-name" href="{{url}}">{{name}}</a>
+                {{#hasprogress}}
+                <div class="progress mx-prow-bar" role="progressbar" aria-label="{{progresslabel}}"
+                     aria-valuenow="{{progress}}" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar" style="width: {{progress}}%"></div>
+                </div>
+                <div class="mx-prow-text">{{progresstext}}</div>
+                {{/hasprogress}}
+                {{^hasprogress}}
+                <div class="mx-prow-bar"></div>
+                <div class="mx-prow-text mx-res-muted">{{#str}}progressnottracked, theme_medonex{{/str}}</div>
+                {{/hasprogress}}
+            </li>
+            {{/progressrows}}
+        </ul>
+    </section>
+    {{/hasprogressrows}}
+    {{/iscandidate}}
+    {{/isdashboard}}
+
+    {{#ishome}}
+    {{! ===== Course Overview ===== }}
+    <section class="mx-section mx-overview" aria-labelledby="mx-co-{{uniqid}}">
+        <div class="mx-section-head">
+            <div>
+                <h2 class="mx-section-title" id="mx-co-{{uniqid}}">{{#str}}courseoverview, theme_medonex{{/str}}</h2>
+                <div class="mx-section-sub" data-region="mx-count">{{counttext}}</div>
+            </div>
+            {{#canmanage}}
+            <div class="mx-section-actions">
+                <a class="btn mx-btn-outline" href="{{manageurl}}">{{#str}}managecourses, theme_medonex{{/str}}</a>
+                {{#cancreate}}
+                <a class="btn btn-primary" href="{{createurl}}"><i class="fa-solid fa-plus" aria-hidden="true"></i> {{#str}}createcourse, theme_medonex{{/str}}</a>
+                {{/cancreate}}
+            </div>
+            {{/canmanage}}
+        </div>
+
+        {{#hascourses}}
+        <div class="mx-filters">
+            <div class="mx-search">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input type="search" class="form-control" data-region="mx-search"
+                       placeholder="{{#str}}searchcourses, theme_medonex{{/str}}"
+                       aria-label="{{#str}}searchcourses, theme_medonex{{/str}}">
+            </div>
+{{#showcategories}}
+            <select class="custom-select mx-select" data-region="mx-category" aria-label="{{#str}}category, theme_medonex{{/str}}">
+                <option value="">{{#str}}allcategories, theme_medonex{{/str}}</option>
+                {{#categories}}<option value="{{id}}">{{name}}</option>{{/categories}}
+            </select>
+            {{/showcategories}}
+            {{^showcategories}}<input type="hidden" data-region="mx-category" value="">{{/showcategories}}
+            <select class="custom-select mx-select" data-region="mx-sort" aria-label="{{#str}}sortcourses, theme_medonex{{/str}}">
+                <option value="az">{{#str}}sortnameaz, theme_medonex{{/str}}</option>
+                <option value="za">{{#str}}sortnameza, theme_medonex{{/str}}</option>
+                <option value="progress">{{#str}}sortprogress, theme_medonex{{/str}}</option>
+            </select>
+            <div class="mx-viewtoggle" role="group" aria-label="{{#str}}courselayout, theme_medonex{{/str}}">
+                <button type="button" class="mx-viewbtn is-active" data-view="card" aria-pressed="true"
+                        title="{{#str}}cardview, theme_medonex{{/str}}" aria-label="{{#str}}cardview, theme_medonex{{/str}}">
+                    <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></button>
+                <button type="button" class="mx-viewbtn" data-view="list" aria-pressed="false"
+                        title="{{#str}}listview, theme_medonex{{/str}}" aria-label="{{#str}}listview, theme_medonex{{/str}}">
+                    <i class="fa-solid fa-list" aria-hidden="true"></i></button>
+            </div>
+        </div>
+
+        <ul class="mx-courses" data-region="mx-courses">
+            {{#courses}}
+            <li class="mx-course-item" data-name="{{searchname}}" data-category="{{categoryid}}"
+                data-progress="{{progress}}" data-sortname="{{name}}">
+                <article class="mx-course{{#hidden}} is-hidden-course{{/hidden}}">
+                    <span class="mx-tile" aria-hidden="true"><i class="fa-solid {{icon}}"></i></span>
+                    {{#hasmenu}}
+                    <div class="mx-menu dropdown">
+                        <button type="button" class="mx-kebab" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" aria-label="{{actionslabel}}">
+                            <i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-right">
+                            {{#menu}}<a class="dropdown-item" href="{{url}}">{{label}}</a>{{/menu}}
+                        </div>
+                    </div>
+                    {{/hasmenu}}
+                    <div class="mx-course-text">
+                        <h3 class="mx-course-title">{{name}}</h3>
+                        {{#showcategories}}<div class="mx-course-cat">{{category}}</div>{{/showcategories}}
+                    </div>
+                    <div class="mx-course-progress">
+                        {{#hasprogress}}
+                        <div class="progress" role="progressbar" aria-label="{{progresslabel}}"
+                             aria-valuenow="{{progress}}" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar" style="width: {{progress}}%"></div>
+                        </div>
+                        <div class="mx-progress-text">
+                            {{#complete}}<i class="fa-regular fa-circle-check mx-done" aria-hidden="true"></i>{{/complete}}
+                            {{progresstext}}
+                        </div>
+                        {{/hasprogress}}
+                        {{^hasprogress}}
+                        <div class="mx-progress-none">{{#str}}progressnottracked, theme_medonex{{/str}}</div>
+                        {{/hasprogress}}
+                    </div>
+                    <div class="mx-course-foot">
+                        <a class="mx-open" href="{{url}}" aria-label="{{openlabel}}">
+                            {{#str}}opencourse, theme_medonex{{/str}} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+            </li>
+            {{/courses}}
+        </ul>
+
+        <div class="mx-empty" data-region="mx-nomatch" hidden>
+            <i class="fa-solid fa-magnifying-glass mx-empty-icon" aria-hidden="true"></i>
+            <div class="mx-empty-title">{{#str}}nocoursesmatch, theme_medonex{{/str}}</div>
+            <div class="mx-empty-sub">{{#str}}nocoursesmatchhelp, theme_medonex{{/str}}</div>
+            <button type="button" class="btn mx-btn-outline" data-action="mx-clear">{{#str}}clearfilters, theme_medonex{{/str}}</button>
+        </div>
+        {{/hascourses}}
+        {{^hascourses}}
+        <div class="mx-empty">
+            <i class="fa-solid fa-book-open mx-empty-icon" aria-hidden="true"></i>
+            <div class="mx-empty-title">{{#str}}nocourses, theme_medonex{{/str}}</div>
+            <div class="mx-empty-sub">{{#str}}nocourseshelp, theme_medonex{{/str}}</div>
+        </div>
+        {{/hascourses}}
+    </section>
+    {{/ishome}}
+
+    {{#iscandidate}}
+    {{! ===== Upcoming Activities ===== }}
+    <section class="mx-section" aria-labelledby="mx-ua-{{uniqid}}">
+        <div class="mx-section-head">
+            <div>
+                <h2 class="mx-section-title" id="mx-ua-{{uniqid}}">{{#str}}upcomingactivities, theme_medonex{{/str}}</h2>
+                <div class="mx-section-sub">{{#str}}upcomingsub, theme_medonex{{/str}}</div>
+            </div>
+            <select class="custom-select mx-select mx-range" data-region="mx-range" aria-label="{{#str}}daterange, theme_medonex{{/str}}">
+                <option value="7">{{#str}}next7days, theme_medonex{{/str}}</option>
+                <option value="30" selected>{{#str}}next30days, theme_medonex{{/str}}</option>
+                <option value="90">{{#str}}next3months, theme_medonex{{/str}}</option>
+            </select>
+        </div>
+
+        <ul class="mx-activities" data-region="mx-activities">
+            {{#activities}}
+            <li class="mx-act" data-days="{{days}}">
+                <span class="mx-tile mx-tile-sm" aria-hidden="true"><i class="fa-solid {{icon}}"></i></span>
+                <div class="mx-act-text">
+                    {{#url}}<a class="mx-act-title" href="{{url}}">{{name}}</a>{{/url}}
+                    {{^url}}<span class="mx-act-title">{{name}}</span>{{/url}}
+                    <div class="mx-act-meta">{{meta}}</div>
+                </div>
+                <div class="mx-act-when">
+                    <div class="mx-when{{#urgent}} is-urgent{{/urgent}}">{{when}}</div>
+                    <div class="mx-act-time">{{time}}</div>
+                </div>
+            </li>
+            {{/activities}}
+        </ul>
+        <div class="mx-empty" data-region="mx-noact" {{#hasactivities}}hidden{{/hasactivities}}>
+            <i class="fa-regular fa-calendar-check mx-empty-icon" aria-hidden="true"></i>
+            <div class="mx-empty-title">{{#str}}noactivities, theme_medonex{{/str}}</div>
+            <div class="mx-empty-sub">{{#str}}noactivitieshelp, theme_medonex{{/str}}</div>
+        </div>
+    </section>
+    {{/iscandidate}}
+</div>
+{{#js}}
+(function() {
+    var root = document.getElementById('mx-home-{{uniqid}}');
+    if (!root) {
+        return;
+    }
+    var q = function(r) { return root.querySelector('[data-region="' + r + '"]'); };
+    var list = q('mx-courses');
+    var search = q('mx-search');
+    var cat = q('mx-category');
+    var sort = q('mx-sort');
+    var count = q('mx-count');
+    var nomatch = q('mx-nomatch');
+    var viewBtns = root.querySelectorAll('.mx-viewbtn');
+    var KEY = 'theme_medonex_view';
+
+    function applyCourses() {
+        if (!list) {
+            return;
+        }
+        var items = Array.prototype.slice.call(list.children);
+        var term = (search.value || '').trim().toLowerCase();
+        var c = cat.value;
+        var shown = 0;
+        items.forEach(function(li) {
+            var ok = (!term || li.dataset.name.indexOf(term) !== -1) && (!c || li.dataset.category === c);
+            li.hidden = !ok;
+            if (ok) {
+                shown++;
+            }
+        });
+        var s = sort.value;
+        items.sort(function(a, b) {
+            if (s === 'progress') {
+                return (+b.dataset.progress) - (+a.dataset.progress) ||
+                    a.dataset.sortname.localeCompare(b.dataset.sortname);
+            }
+            var r = a.dataset.sortname.localeCompare(b.dataset.sortname);
+            return s === 'za' ? -r : r;
+        }).forEach(function(li) { list.appendChild(li); });
+
+        var total = items.length;
+        count.textContent = shown === total ? root.dataset.strCount
+            : root.dataset.strOf.replace('{x}', shown).replace('{n}', total);
+        nomatch.hidden = shown !== 0;
+        list.hidden = shown === 0;
+    }
+
+    function setView(view) {
+        if (!list) {
+            return;
+        }
+        list.classList.toggle('is-list', view === 'list');
+        viewBtns.forEach(function(b) {
+            var on = b.dataset.view === view;
+            b.classList.toggle('is-active', on);
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        try { window.localStorage.setItem(KEY, view); } catch (e) { /* ignore */ }
+    }
+
+    if (list) {
+        search.addEventListener('input', applyCourses);
+        cat.addEventListener('change', applyCourses);
+        sort.addEventListener('change', applyCourses);
+        viewBtns.forEach(function(b) {
+            b.addEventListener('click', function() { setView(b.dataset.view); });
+        });
+        root.querySelector('[data-action="mx-clear"]').addEventListener('click', function() {
+            search.value = '';
+            cat.value = '';
+            applyCourses();
+            search.focus();
+        });
+        var saved = null;
+        try { saved = window.localStorage.getItem(KEY); } catch (e) { /* ignore */ }
+        setView(saved === 'list' ? 'list' : 'card');
+        applyCourses();
+    }
+
+    // Upcoming activities: filter by the chosen date range.
+    var range = q('mx-range');
+    var acts = q('mx-activities');
+    var noact = q('mx-noact');
+    function applyRange() {
+        var max = +range.value;
+        var shown = 0;
+        Array.prototype.forEach.call(acts.children, function(li) {
+            var ok = (+li.dataset.days) <= max;
+            li.hidden = !ok;
+            if (ok) {
+                shown++;
+            }
+        });
+        noact.hidden = shown !== 0;
+        acts.hidden = shown === 0;
+    }
+    if (range && acts) {
+        range.addEventListener('change', applyRange);
+        applyRange();
+    }
+})();
+{{/js}}

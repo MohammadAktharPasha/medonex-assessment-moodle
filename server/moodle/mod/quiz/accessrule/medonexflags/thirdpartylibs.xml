@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libraries>
+    <library>
+        <location>lib/mediapipe</location>
+        <name>MediaPipe Tasks Vision (Face Landmarker)</name>
+        <version>1.4.0</version>
+        <license>Apache-2.0</license>
+        <repository>https://github.com/google-ai-edge/mediapipe</repository>
+        <notes>vision_bundle.js and wasm/vision_wasm_internal.* from npm @mediapipe/tasks-vision 1.4.0.
+            face_landmarker.task (float16/1) from storage.googleapis.com/mediapipe-models. Hosted locally so no
+            third-party CDN is contacted during a quiz.</notes>
+    </library>
+</libraries>

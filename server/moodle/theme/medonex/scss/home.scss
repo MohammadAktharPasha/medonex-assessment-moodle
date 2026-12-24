@@ -1,0 +1,1413 @@
+// ===================================================================
+// Medonex theme - site-wide colour touches + the home page
+// (Dashboard and Site home). Measurements match the Lovable prototype.
+// ===================================================================
+
+// ---- Site-wide: top bar, cards, soft shadows ----
+.navbar.fixed-top {
+    // Colour set in the "Rainbow frame" section below. No blur: it would trap the fixed sidebar.
+    box-shadow: none;
+}
+.card {
+    border-color: $mx-border;
+}
+.block.card {
+    box-shadow: 0 1px 2px rgba($mx-foreground, 0.04), 0 4px 14px -6px rgba($mx-foreground, 0.08);
+}
+.btn-secondary {
+    background-color: $mx-background;
+    border-color: $mx-border;
+    color: $mx-foreground;
+    &:hover {
+        background-color: $mx-muted;
+        border-color: $mx-input;
+        color: $mx-foreground;
+    }
+}
+.btn-outline-secondary {
+    border-color: $mx-input;
+    color: $mx-foreground;
+}
+.form-control:focus,
+.custom-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba($mx-ring, 0.25);
+}
+
+// ---- Home: hide Moodle's own header + content, show ours ----
+body.medonex-home {
+    #page.drawers .main-inner {
+        background-color: transparent;     // grey page, white cards only
+    }
+    #page-header,
+    #page-content,
+    .secondary-navigation {
+        display: none !important;
+    }
+}
+
+.mx-home {
+    padding-bottom: 2.5rem;
+}
+
+// Welcome
+.mx-welcome {
+    margin-bottom: 1.5rem;                  // 24px to first card
+}
+.mx-welcome-title {
+    font-size: 1.875rem;                    // 30px
+    line-height: 2.25rem;
+    font-weight: 600;
+    color: $mx-foreground;
+    margin: 0 0 0.375rem;                   // 6px
+}
+.mx-welcome-sub {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: $mx-muted-fg;
+    margin: 0;
+}
+
+// Section cards
+.mx-section {
+    background: #fff;
+    border: 1px solid $mx-border;
+    border-radius: 1rem;                    // 16px
+    box-shadow: 0 1px 2px rgba($mx-foreground, 0.04), 0 4px 14px -6px rgba($mx-foreground, 0.08);
+    padding: 1.5rem;                        // 24px
+    margin-bottom: 1.5rem;                  // 24px between sections
+}
+.mx-section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;                  // 24px
+}
+.mx-section-title {
+    font-size: 1.25rem;                     // 20px
+    line-height: 1.75rem;
+    font-weight: 600;
+    color: $mx-foreground;
+    margin: 0 0 0.125rem;
+}
+.mx-section-sub {
+    font-size: 0.875rem;                    // 14px
+    line-height: 1.25rem;
+    color: $mx-muted-fg;
+}
+.mx-section-actions {
+    display: flex;
+    gap: 0.5rem;                            // 8px
+    .btn + .btn { margin-left: 0; }
+    .fa-plus { margin-right: 0.375rem; }
+}
+.mx-btn-outline {
+    background: $mx-background;
+    border: 1px solid $mx-border;
+    color: $mx-foreground;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    &:hover {
+        background: $mx-muted;
+        color: $mx-foreground;
+    }
+}
+
+// Filters row: 44px controls, 12px gaps
+.mx-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;                 // 20px to grid
+}
+.mx-search {
+    position: relative;
+    flex: 1 1 18rem;
+    .fa-magnifying-glass {
+        position: absolute;
+        left: 0.875rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: $mx-muted-fg;
+        font-size: 0.875rem;
+        pointer-events: none;
+    }
+    .form-control {
+        height: 2.75rem;
+        padding-left: 2.5rem;               // 40px for the icon
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    }
+}
+.mx-select {
+    height: 2.75rem;
+    min-width: 11rem;
+    flex: 0 1 12rem;
+    border-radius: 0.625rem;
+    border-color: $mx-input;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.mx-range {
+    flex: 0 0 auto;
+    width: auto;
+}
+.mx-viewtoggle {
+    display: inline-flex;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    border: 1px solid $mx-border;
+    border-radius: 0.625rem;
+    background: #fff;
+}
+.mx-viewbtn {
+    width: 2.25rem;
+    height: 2.125rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: $mx-muted-fg;
+    &:hover { background: $mx-muted; }
+    &.is-active {
+        background: $mx-accent;
+        color: $mx-primary;
+    }
+}
+
+// Course grid: 3 columns, 20px gap
+.mx-courses {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 1.25rem;
+    &[hidden] { display: none; }
+}
+@include media-breakpoint-up(lg) {
+    .mx-courses:not(.is-list) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.mx-course-item[hidden] {
+    display: none;
+}
+
+// One course card
+.mx-course {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "tile menu"
+        "text text"
+        "progress progress"
+        "foot foot";
+    background: #fff;
+    border: 1px solid $mx-border;
+    border-radius: 1rem;                    // 16px
+    padding: 1.25rem;                       // 20px
+    min-height: 18.6875rem;                 // 299px
+    transition: border-color 0.15s, box-shadow 0.15s;
+    &:hover {
+        border-color: rgba($mx-primary, 0.35);
+        box-shadow: 0 4px 14px -6px rgba($mx-foreground, 0.12);
+    }
+    &.is-hidden-course { opacity: 0.7; }
+}
+.mx-tile {
+    grid-area: tile;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;                         // 44px
+    height: 2.75rem;
+    border-radius: 0.75rem;                 // 12px
+    background: $mx-accent;
+    color: $mx-primary;
+    font-size: 1.125rem;
+}
+.mx-tile-sm {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 0.625rem;
+    font-size: 0.9375rem;
+}
+.mx-menu {
+    grid-area: menu;
+}
+.mx-kebab {
+    width: 2rem;
+    height: 2rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: $mx-muted-fg;
+    &:hover,
+    &:focus { background: $mx-muted; color: $mx-foreground; }
+}
+.mx-course-text {
+    grid-area: text;
+    margin-top: 1rem;                       // 16px tile -> title
+}
+.mx-course-title {
+    font-size: 1rem;                        // 16px
+    line-height: 1.5rem;
+    font-weight: 600;
+    color: $mx-foreground;
+    margin: 0;
+}
+.mx-course-cat {
+    font-size: 0.875rem;                    // 14px
+    line-height: 1.25rem;
+    color: $mx-muted-fg;
+    margin-top: 0.25rem;                    // 4px
+}
+.mx-course-progress {
+    grid-area: progress;
+    align-self: end;
+    margin-top: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid $mx-border;    // divider above "Open course"
+    .progress {
+        height: 0.375rem;                   // 6px
+        border-radius: 999px;
+        background: rgba($mx-primary, 0.2);
+        margin-bottom: 0.625rem;
+    }
+    .progress-bar {
+        background: $mx-primary;
+        border-radius: 999px;
+    }
+}
+.mx-progress-text,
+.mx-progress-none {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: $mx-muted-fg;
+}
+.mx-progress-text { color: $mx-foreground; }
+.mx-done {
+    color: $mx-success;
+    margin-right: 0.25rem;
+}
+.mx-course-foot {
+    grid-area: foot;
+    padding-top: 1rem;
+}
+.mx-open {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;                          // 6px
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: $mx-primary;
+    &:hover { color: $mx-primary-dark; text-decoration: none; }
+    .fa-arrow-right { font-size: 0.75rem; transition: transform 0.15s; }
+    &:hover .fa-arrow-right { transform: translateX(2px); }
+}
+
+// List view: one row per course
+.mx-courses.is-list {
+    display: block;
+    border: 1px solid $mx-border;
+    border-radius: 1rem;
+    overflow: hidden;
+    .mx-course-item + .mx-course-item .mx-course {
+        border-top: 1px solid $mx-border;
+    }
+    .mx-course {
+        min-height: 0;
+        border: 0;
+        border-radius: 0;
+        padding: 1rem 1.25rem;
+        grid-template-columns: 2.75rem minmax(0, 1fr) 14rem auto 2rem;
+        grid-template-rows: auto;
+        grid-template-areas: "tile text progress foot menu";
+        column-gap: 1rem;
+        align-items: center;
+        &:hover { box-shadow: none; background: $mx-background; }
+    }
+    .mx-course-text { margin-top: 0; }
+    .mx-course-progress {
+        align-self: center;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        .progress { margin-bottom: 0.375rem; }
+    }
+    .mx-course-foot { padding: 0 0 0 1rem; }
+}
+@include media-breakpoint-down(sm) {
+    .mx-courses.is-list .mx-course {
+        grid-template-columns: 2.75rem minmax(0, 1fr) 2rem;
+        grid-template-areas:
+            "tile text menu"
+            "progress progress progress"
+            "foot foot foot";
+        row-gap: 0.75rem;
+    }
+    .mx-courses.is-list .mx-course-foot { padding-left: 0; }
+}
+
+// Empty states
+.mx-empty {
+    text-align: center;
+    border: 1px dashed $mx-border;
+    border-radius: 1rem;
+    padding: 2.5rem 1.5rem;
+    &[hidden] { display: none; }
+}
+.mx-empty-icon {
+    font-size: 1.75rem;
+    color: $mx-muted-fg;
+    margin-bottom: 0.75rem;
+}
+.mx-empty-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: $mx-foreground;
+}
+.mx-empty-sub {
+    font-size: 0.875rem;
+    color: $mx-muted-fg;
+    margin: 0.25rem auto 1rem;
+    max-width: 24rem;
+}
+
+// Upcoming activities
+.mx-activities {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid $mx-border;
+    border-radius: 1rem;
+    overflow: hidden;
+    &[hidden] { display: none; }
+}
+.mx-act {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1rem;
+    & + & { border-top: 1px solid $mx-border; }
+    &[hidden] { display: none; }
+    &:hover { background: $mx-background; }
+}
+.mx-act-text {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.mx-act-title {
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5rem;
+    color: $mx-foreground;
+    &:hover { color: $mx-primary; text-decoration: none; }
+}
+.mx-act-meta {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: $mx-muted-fg;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.mx-act-when {
+    text-align: right;
+    flex: 0 0 auto;
+}
+.mx-when {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $mx-foreground;
+    &.is-urgent { color: $mx-primary; }
+}
+.mx-act-time {
+    font-size: 0.875rem;
+    color: $mx-muted-fg;
+}
+
+// Phones: stack the header actions and filters
+@include media-breakpoint-down(sm) {
+    .mx-welcome-title { font-size: 1.5rem; line-height: 2rem; }
+    .mx-section { padding: 1.25rem; }
+    .mx-select { flex: 1 1 100%; }
+}
+
+// ===================================================================
+// Drag handle on the menu's right edge (desktop only)
+// ===================================================================
+.mx-resizer {
+    display: none;
+}
+@include media-breakpoint-up(lg) {
+    body:has(.primary-navigation) .mx-resizer {
+        display: block;
+        position: fixed;
+        top: $navbar-height;
+        bottom: 0;
+        left: calc(var(--mx-sidebar-w, 256px) - 5px);
+        width: 10px;
+        z-index: $zindex-fixed;
+        cursor: col-resize;
+        touch-action: none;
+        &::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 3px;
+            width: 4px;
+            height: 48px;
+            margin-top: -24px;
+            border-radius: 4px;
+            background: rgba(#fff, 0.9);
+            box-shadow: 0 0 0 1px rgba($mx-foreground, 0.12), 0 2px 6px rgba($mx-foreground, 0.2);
+            opacity: 0.55;
+            transition: opacity 0.15s, height 0.15s, margin-top 0.15s;
+        }
+        &:hover::after,
+        &:focus::after,
+        &.is-dragging::after {
+            opacity: 1;
+            height: 72px;
+            margin-top: -36px;
+        }
+        &:focus {
+            outline: none;
+        }
+        &:focus-visible::after {
+            box-shadow: 0 0 0 3px rgba($mx-ring, 0.6);
+        }
+    }
+}
+// While dragging: no text selection, no slide animations, resize cursor everywhere
+body.mx-resizing {
+    cursor: col-resize !important;
+    user-select: none;
+    #page,
+    .drawer {
+        transition: none !important;
+    }
+}
+
+// ===================================================================
+// DARK DESIGN (static)
+// - Page: deep navy with soft, still colour glows.
+// - Top bar + menu: a darker shade, so they stand apart from the middle.
+// - Boxes: light, softly tinted inside with a colourful gradient border
+//   and glow, so content is easy to read.
+// ===================================================================
+$mx-dk-page:     #ffffff;   // page background
+$mx-dk-frame:    #ffffff;   // top bar + menu (darker than the page)
+$mx-dk-line:     rgba(#6366f1, 0.15);
+$mx-dk-text:     #0e182b;
+$mx-dk-muted:    #2a354a;
+$mx-grad-a:      #6366f1;   // indigo
+$mx-grad-b:      #06b6d4;   // cyan
+$mx-grad-c:      #a855f7;   // violet
+$mx-box-in:      #f7f9fc;   // box inside: prototype light grey
+$mx-box-in-2:    #f7f9fc;   // box inside (same grey, no gradient)
+$mx-card:        #eff2f6;   // inner cards and rows: slightly deeper neutral grey
+$mx-field:       #fbfcfd;   // inputs, small buttons, pop-ups
+
+// ---- Page background: static, with two soft colour glows ----
+body {
+    background-color: $mx-dk-page;
+    background-image: none;
+    background-attachment: fixed;
+}
+#page-wrapper,
+#page,
+#page.drawers,
+#page-footer {
+    background: transparent;
+}
+
+// ---- Top bar ----
+.navbar.fixed-top {
+    background: $mx-dk-frame !important;
+    border-bottom: 1px solid $mx-dk-line;
+    box-shadow: 0 1px 0 rgba($mx-grad-a, 0.35), 0 6px 18px -14px rgba($mx-grad-a, 0.35);
+    .navbar-brand,
+    .nav-link,
+    .usermenu .btn,
+    .usermenu .login,
+    .popover-region-toggle,
+    .editmode-switch-form label,
+    .btn.drawertoggle,
+    .icon {
+        color: $mx-dk-text !important;
+    }
+    .navbar-brand {
+        font-weight: 600;
+        letter-spacing: 0.2px;
+    }
+    .usermenu .userinitials {
+        background: linear-gradient(135deg, $mx-grad-a, $mx-grad-b);
+        color: #fff;
+        border: 0;
+    }
+    .divider {
+        border-color: $mx-dk-line;
+    }
+}
+
+// ---- Left menu ----
+@include media-breakpoint-up(lg) {
+    .primary-navigation {
+        background: $mx-dk-frame !important;
+        border-right: 1px solid $mx-dk-line !important;
+        box-shadow: 1px 0 0 rgba($mx-grad-a, 0.25);
+        .navigation .nav-link,
+        .moremenu .nav-link {
+            color: $mx-dk-muted;
+            font-weight: 500;
+            &:hover,
+            &:focus {
+                background-color: rgba(#6366f1, 0.08);
+                color: $mx-dk-text;
+            }
+            &.active {
+                background: linear-gradient(135deg, $mx-grad-a, $mx-grad-b);
+                color: #fff;
+                font-weight: 600;
+                box-shadow: 0 6px 18px -6px rgba($mx-grad-a, 0.7);
+            }
+        }
+        .dropdown-menu .dropdown-item {
+            color: $mx-dk-muted;
+        }
+    }
+}
+// Mobile slide-in menu
+.drawer.drawer-left.drawer-primary {
+    background: $mx-dk-frame;
+    color: $mx-dk-text;
+    .list-group-item,
+    a {
+        background: transparent;
+        color: $mx-dk-text;
+        border-color: $mx-dk-line;
+    }
+    .list-group-item.active,
+    a.active {
+        background: linear-gradient(135deg, $mx-grad-a, $mx-grad-b);
+        color: #fff;
+    }
+}
+
+// ---- Gradient-border box (the main look) ----
+@mixin mx-box($radius: 1rem, $width: 2px) {
+    border: $width solid transparent !important;
+    border-radius: $radius;
+    background:
+        linear-gradient(180deg, $mx-box-in, $mx-box-in-2) padding-box,
+        linear-gradient(135deg, $mx-grad-a, $mx-grad-b 50%, $mx-grad-c) border-box !important;
+    box-shadow:
+        0 0 0 1px rgba($mx-grad-a, 0.15),
+        0 0 22px -8px rgba($mx-grad-a, 0.3),
+        0 18px 36px -22px rgba($mx-grad-a, 0.35) !important;
+}
+
+// Outer boxes: main content panel on every page, home sections, blocks
+#page.drawers .main-inner,
+.mx-section,
+.block.card {
+    @include mx-box();
+}
+.mx-section {
+    padding: 1.5rem;
+}
+// Home page: the sections are the boxes; the wrapper is invisible
+body.medonex-home #page.drawers .main-inner {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+// Things Moodle paints white/grey inside a box: let the tint show
+#page.drawers .main-inner {
+    #region-main,
+    .nav-tabs,
+    .more-nav,
+    .secondary-navigation,
+    .tertiary-navigation,
+    .bg-white,
+    .bg-light,
+    .tab-content,
+    .generalbox,
+    .table,
+    .generaltable,
+    .flexible,
+    .admintable,
+    .table thead th,
+    .generaltable thead th {
+        background-color: transparent !important;
+    }
+    .table-striped tbody tr:nth-of-type(odd),
+    .generaltable tbody tr:nth-of-type(odd) {
+        background-color: rgba($mx-grad-a, 0.04) !important;
+    }
+    .table-hover tbody tr:hover,
+    .generaltable tbody tr:hover {
+        background-color: rgba($mx-grad-a, 0.08) !important;
+    }
+}
+
+// ---- Inner cards: white with a soft indigo border + colour top edge ----
+.mx-course {
+    background: $mx-card !important;
+    border: 1.5px solid rgba($mx-grad-a, 0.22) !important;
+    box-shadow: 0 6px 18px -12px rgba($mx-grad-a, 0.5);
+    position: relative;
+    overflow: hidden;
+    &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        height: 4px;
+        background: linear-gradient(90deg, $mx-grad-a, $mx-grad-b, $mx-grad-c);
+    }
+    &:hover {
+        border-color: $mx-grad-a !important;
+        box-shadow: 0 0 0 3px rgba($mx-grad-a, 0.15), 0 14px 30px -14px rgba($mx-grad-a, 0.7);
+        transform: translateY(-2px);
+    }
+    transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+.mx-courses.is-list {
+    background: $mx-card;
+    border: 1.5px solid rgba($mx-grad-a, 0.22);
+    .mx-course {
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none;
+        &::before { display: none; }
+        &:hover { transform: none; box-shadow: none; background: rgba($mx-grad-a, 0.04) !important; }
+    }
+    .mx-course-item + .mx-course-item .mx-course {
+        border-top: 1px solid rgba($mx-grad-a, 0.12) !important;
+    }
+}
+.mx-activities {
+    background: $mx-card;
+    border: 1.5px solid rgba($mx-grad-a, 0.22);
+}
+.mx-act + .mx-act {
+    border-top-color: rgba($mx-grad-a, 0.12);
+}
+.mx-empty {
+    background: rgba($mx-card, 0.7);
+    border: 1.5px dashed rgba($mx-grad-a, 0.35);
+}
+.card:not(.block) {
+    border-color: rgba($mx-grad-a, 0.22);
+}
+.course-section {
+    background: $mx-card;
+    border: 1.5px solid rgba($mx-grad-a, 0.18) !important;
+}
+
+// Icon tiles: gradient with white icon
+.mx-tile {
+    background: linear-gradient(135deg, $mx-grad-a, $mx-grad-b);
+    color: #fff;
+    box-shadow: 0 6px 14px -6px rgba($mx-grad-a, 0.8);
+}
+.mx-progress-text .mx-done {
+    color: $mx-success;
+}
+.mx-course-progress .progress {
+    background: rgba($mx-grad-a, 0.15);
+}
+.mx-course-progress .progress-bar {
+    background: linear-gradient(90deg, $mx-grad-a, $mx-grad-b);
+}
+
+// Buttons
+.btn-primary,
+.mx-section .btn-primary {
+    background: linear-gradient(135deg, $mx-grad-a, $mx-grad-b);
+    border: 0;
+    box-shadow: 0 6px 16px -8px rgba($mx-grad-a, 0.9);
+    &:hover,
+    &:focus {
+        background: linear-gradient(135deg, darken($mx-grad-a, 6%), darken($mx-grad-b, 6%));
+    }
+}
+.mx-btn-outline {
+    background: $mx-field;
+    border: 1.5px solid rgba($mx-grad-a, 0.35);
+    color: $mx-foreground;
+    &:hover {
+        border-color: $mx-grad-a;
+        background: $mx-field;
+    }
+}
+.mx-viewtoggle {
+    background: $mx-field;
+    border-color: rgba($mx-grad-a, 0.25);
+}
+.mx-viewbtn.is-active {
+    background: linear-gradient(135deg, $mx-grad-a, $mx-grad-b);
+    color: #fff;
+}
+.form-control,
+.custom-select,
+.form-select {
+    background-color: $mx-field;
+}
+.form-control:focus,
+.custom-select:focus {
+    border-color: $mx-grad-a;
+    box-shadow: 0 0 0 3px rgba($mx-grad-a, 0.2);
+}
+
+// ---- Home: text that sits directly on the dark page ----
+body.medonex-home {
+    .mx-welcome-title {
+        color: $mx-foreground;
+        text-shadow: none;
+    }
+    .mx-welcome-sub {
+        color: $mx-dk-muted;
+    }
+}
+
+// ---- Side drawers (course index, blocks) as light boxes ----
+.drawer.drawer-left:not(.drawer-primary),
+.drawer-right {
+    background: $mx-box-in;
+    border-right: 1px solid rgba($mx-grad-a, 0.25);
+}
+.drawer-toggles .drawer-toggler .btn {
+    background: $mx-field;
+    box-shadow: 0 0 0 2px rgba($mx-grad-a, 0.35), 0 6px 16px -8px rgba($mx-grad-a, 0.4);
+}
+
+// ---- Footer text on the dark page ----
+#page-footer,
+.btn-footer-popover {
+    color: $mx-dk-text;
+}
+
+// Pop-ups stay plain white
+.dropdown-menu,
+.modal-content,
+.popover,
+.popover-region-container {
+    background-color: $mx-field !important;
+}
+
+// Resize handle on dark
+.mx-resizer::after {
+    background: linear-gradient(180deg, $mx-grad-a, $mx-grad-b) !important;
+    box-shadow: 0 0 10px rgba($mx-grad-b, 0.6) !important;
+}
+
+// Moodle pieces that stay white inside boxes: give them the card tint
+#page.drawers .main-inner {
+    .activity-item,
+    .course-content .section .activity,
+    .list-group-item,
+    .card:not(.block):not(.mx-section),
+    .card-body,
+    .card-footer,
+    .card-header {
+        background-color: $mx-card;
+    }
+}
+#page.drawers .main-inner .secondary-navigation .moremenu,
+#page.drawers .main-inner .secondary-navigation .navigation {
+    background-color: transparent !important;
+}
+
+// ---- Login page (matches the Lovable login design) ----
+$mx-teal: #0f9a98;
+$mx-login-blue: #1565c0;
+$mx-login-line: #d9dee6;
+body.pagelayout-login {
+    background:
+        radial-gradient(900px 600px at 100% 0%, rgba($mx-teal, 0.08), transparent 60%),
+        linear-gradient(180deg, #f5f8fc 0%, #eef4f8 100%) !important;
+    background-attachment: fixed !important;
+}
+.pagelayout-login #page {
+    background: transparent !important;
+    padding-top: 2rem !important;
+}
+.mx-login.login-wrapper {
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: calc(100vh - 4rem);
+    padding: 0 1rem 2rem;
+}
+.mx-login-brand {
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+.mx-login-logo {
+    font-size: 1.875rem;                // 30px
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    color: $mx-foreground;
+    span {
+        color: $mx-teal;
+    }
+}
+.mx-login-tagline {
+    margin-top: 0.375rem;
+    font-size: 1rem;
+    color: $mx-muted-fg;
+}
+.pagelayout-login .login-container {
+    background: #fff !important;
+    border: 1px solid #e6eaf0 !important;
+    border-top: 3px solid $mx-teal !important;
+    border-radius: 1rem;
+    box-shadow: 0 1px 2px rgba(#0f172a, 0.04), 0 16px 40px -18px rgba(#0f172a, 0.18) !important;
+    padding: 2.5rem 2.5rem 2rem;
+    margin-bottom: 1.25rem;
+}
+.mx-loginform {
+    .mx-login-title {
+        font-size: 1.75rem !important;  // 28px
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        color: $mx-foreground;
+        margin-bottom: 0.5rem;
+    }
+    .mx-login-sub {
+        font-size: 0.9375rem;
+        color: $mx-muted-fg;
+        margin-bottom: 2rem;
+    }
+    .mx-login-label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: $mx-foreground;
+    }
+    .mx-login-labelrow {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        .mx-login-label {
+            margin-bottom: 0.5rem;
+        }
+    }
+    .mx-login-forgot {
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: $mx-login-blue;
+    }
+    .form-control {
+        height: 3.25rem;                // 52px
+        padding: 0 1rem;
+        font-size: 1rem;
+        background: #fff !important;
+        border: 1px solid $mx-login-line !important;
+        border-radius: 0.625rem;
+        box-shadow: 0 1px 2px rgba(#0f172a, 0.05);
+        &::placeholder {
+            color: #7a8394;
+        }
+        &:focus {
+            border-color: $mx-login-blue !important;
+            box-shadow: 0 0 0 3px rgba($mx-login-blue, 0.15);
+        }
+    }
+    .login-form-password {
+        margin-bottom: 1.5rem !important;
+    }
+    .mx-login-submit {
+        height: 3.25rem;
+        font-size: 1.0625rem;
+        font-weight: 600;
+        background: $mx-login-blue !important;
+        border: 0;
+        border-radius: 0.625rem;
+        box-shadow: 0 4px 12px -6px rgba($mx-login-blue, 0.6) !important;
+        &:hover,
+        &:focus {
+            background: darken($mx-login-blue, 6%) !important;
+        }
+    }
+    .login-divider {
+        margin: 2rem 0 1.75rem;
+        border-top: 1px solid #e8ebf0;
+    }
+    .mx-login-signup {
+        .login-heading {
+            font-size: 1rem !important;
+            font-weight: 600;
+            color: $mx-foreground;
+            margin-bottom: 0.625rem;
+        }
+        p {
+            font-size: 0.9375rem;
+            color: $mx-muted-fg;
+            margin-bottom: 1.25rem;
+        }
+    }
+    .mx-login-signupbtn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 3rem;
+        font-size: 1rem;
+        font-weight: 600;
+        color: $mx-foreground !important;
+        background: #fff !important;
+        border: 1px solid $mx-login-line !important;
+        border-radius: 0.625rem;
+        box-shadow: 0 1px 2px rgba(#0f172a, 0.05);
+        &:hover,
+        &:focus {
+            background: #f7f9fc !important;
+            border-color: #c5ccd7 !important;
+        }
+    }
+    .mx-login-guest {
+        margin-top: 1.5rem;
+        padding: 1rem;
+        text-align: center;
+        background: #f6f8fa;
+        border-radius: 0.75rem;
+        p {
+            margin: 0 0 0.25rem;
+            font-size: 0.875rem;
+            color: $mx-muted-fg;
+        }
+        .btn-link {
+            padding: 0;
+            font-size: 1rem;
+            font-weight: 600;
+            color: $mx-login-blue;
+            text-decoration: none;
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+.mx-login-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    .mx-login-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: #4a5363;
+        text-decoration: none;
+        background: none;
+        border: 0;
+        &:hover {
+            color: $mx-foreground;
+            text-decoration: underline;
+        }
+    }
+    .mx-help-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 1.125rem;
+        height: 1.125rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        border: 1.5px solid currentColor;
+        border-radius: 50%;
+    }
+}
+@include media-breakpoint-down(sm) {
+    .pagelayout-login .login-container {
+        padding: 1.75rem 1.25rem 1.5rem;
+    }
+}
+
+// ---- Course Overview box: grey inside (gradient border kept) ----
+$mx-grey: #f7f9fc;
+.mx-section.mx-overview {
+    background:
+        linear-gradient($mx-grey, $mx-grey) padding-box,
+        linear-gradient(135deg, $mx-grad-a, $mx-grad-b 50%, $mx-grad-c) border-box !important;
+}
+
+// ---- Sidebar highlight: navy blue ----
+$mx-navy: #0b2a5b;
+@include media-breakpoint-up(lg) {
+    .primary-navigation {
+        .navigation .nav-link.active,
+        .moremenu .nav-link.active {
+            background: $mx-navy !important;
+            color: #fff !important;
+            box-shadow: 0 6px 16px -8px rgba($mx-navy, 0.8) !important;
+        }
+    }
+}
+.drawer.drawer-left.drawer-primary {
+    .list-group-item.active,
+    a.active {
+        background: $mx-navy !important;
+        color: #fff !important;
+    }
+}
+
+// ---- Collapsible left menu ----
+.mx-navtoggle {
+    display: none;
+}
+@include media-breakpoint-up(lg) {
+    .mx-navtoggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 auto;
+        width: 2.5rem;
+        height: 2.5rem;
+        margin-right: 0.5rem;
+        padding: 0;
+        border: 1px solid rgba($mx-grad-a, 0.2);
+        border-radius: 0.625rem;
+        background: $mx-field;
+        color: $mx-dk-text;
+        cursor: pointer;
+        transition: background-color 0.15s, border-color 0.15s;
+        &:hover {
+            background: rgba($mx-grad-a, 0.08);
+            border-color: rgba($mx-grad-a, 0.4);
+        }
+        &:focus-visible {
+            outline: 0;
+            box-shadow: 0 0 0 3px rgba($mx-grad-a, 0.3);
+        }
+    }
+    // Three-line icon drawn with CSS
+    .mx-navtoggle-bars,
+    .mx-navtoggle-bars::before,
+    .mx-navtoggle-bars::after {
+        display: block;
+        width: 18px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+    }
+    .mx-navtoggle-bars {
+        position: relative;
+        &::before,
+        &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+        }
+        &::before { top: -6px; }
+        &::after { top: 6px; }
+    }
+
+    // Smooth slide when collapsing / expanding (not while dragging)
+    .primary-navigation {
+        transition: transform 0.25s ease, width 0.25s ease;
+    }
+    body:has(.primary-navigation) #page.drawers,
+    body:has(.primary-navigation) #page-footer,
+    .drawer.drawer-left:not(.drawer-primary),
+    .drawer-toggles .drawer-left-toggle {
+        transition: margin-left 0.25s ease, left 0.25s ease;
+    }
+    body.mx-resizing {
+        .primary-navigation,
+        #page.drawers,
+        #page-footer {
+            transition: none !important;
+        }
+    }
+
+    // Collapsed: menu slides out, page takes the full width
+    html.mx-nav-collapsed {
+        .primary-navigation {
+            transform: translateX(-100%);
+            visibility: hidden;
+            transition: transform 0.25s ease, visibility 0s 0.25s;
+        }
+        .mx-resizer {
+            display: none !important;
+        }
+    }
+}
+
+// ---- My courses page: one clean outer container, no inner box ----
+body.page-mycourses #page.drawers .main-inner {
+    padding: 2rem 2rem 2.5rem !important;
+    min-height: calc(100vh - #{$navbar-height} - 6rem);
+
+    // The Course overview block blends into the outer container
+    .block_myoverview.block.card,
+    .block-region .block.card {
+        border: 0 !important;
+        border-radius: 0;
+        background: transparent !important;
+        box-shadow: none !important;
+        margin-bottom: 0 !important;
+    }
+    .block_myoverview .card-body,
+    .block_myoverview .card-footer,
+    .block_myoverview [data-region="filter"],
+    .block_myoverview [data-region="courses-view"],
+    .block_myoverview [data-region="paging-bar-container"] {
+        background: transparent !important;
+        border: 0 !important;
+    }
+    .block_myoverview .card-body {
+        padding: 0 !important;
+    }
+    #region-main > div,
+    #page-content {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .block_myoverview .card-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 1.25rem !important;
+    }
+    // Filters stay on one aligned row with even gaps
+    .block_myoverview [data-region="filter"] {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0 0 1.5rem !important;
+        margin: 0 !important;
+        > * {
+            margin: 0 !important;
+        }
+    }
+    // More breathing room for the cards
+    .block_myoverview [data-region="courses-view"] {
+        padding: 0 !important;
+    }
+    .block_myoverview .card-deck,
+    .block_myoverview .dashboard-card-deck {
+        gap: 1.5rem;
+    }
+    .block_myoverview [data-region="paging-bar-container"],
+    .block_myoverview [data-region="paged-content-page"] + nav {
+        padding-top: 1.5rem !important;
+    }
+}
+@include media-breakpoint-down(sm) {
+    body.page-mycourses #page.drawers .main-inner {
+        padding: 1.25rem 1rem 1.5rem !important;
+    }
+}
+// Title lines up with the content below it
+body.page-mycourses #page.drawers .main-inner #page-header,
+body.page-mycourses #page.drawers .main-inner #page-header > div,
+body.page-mycourses #page.drawers .main-inner #page-header .page-context-header {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+// ---- Dashboard: my numbers, results and course progress ----
+.mx-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+.mx-kpi {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem;
+    border-radius: 1rem;
+    @include mx-box(1rem, 2px);
+}
+.mx-kpi-label {
+    font-size: 0.875rem;
+    color: $mx-muted-fg;
+}
+.mx-kpi-value {
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: $mx-foreground;
+}
+.mx-kpi-hint {
+    font-size: 0.75rem;
+    color: $mx-muted-fg;
+}
+.mx-results-wrap {
+    overflow-x: auto;
+    background: $mx-card;
+    border: 1.5px solid rgba($mx-grad-a, 0.22);
+    border-radius: 0.75rem;
+}
+.mx-results {
+    width: 100%;
+    border-collapse: collapse;
+    th {
+        padding: 0.75rem 1rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        text-align: left;
+        color: $mx-muted-fg;
+        border-bottom: 1px solid rgba($mx-grad-a, 0.15);
+        white-space: nowrap;
+    }
+    td {
+        padding: 0.875rem 1rem;
+        font-size: 0.875rem;
+        vertical-align: middle;
+        color: $mx-foreground;
+    }
+    tbody tr + tr td {
+        border-top: 1px solid rgba($mx-grad-a, 0.12);
+    }
+}
+.mx-res-test {
+    font-weight: 600;
+}
+.mx-res-course,
+.mx-res-muted {
+    font-size: 0.8125rem;
+    color: $mx-muted-fg;
+}
+.mx-res-date {
+    white-space: nowrap;
+}
+.mx-res-score {
+    font-weight: 600;
+}
+.mx-res-bar {
+    width: 7rem;
+    height: 6px;
+    margin-top: 0.25rem;
+    border-radius: 999px;
+    background: rgba($mx-grad-a, 0.15);
+    .progress-bar {
+        background: linear-gradient(90deg, $mx-grad-a, $mx-grad-b);
+    }
+}
+.mx-res-action {
+    text-align: right;
+    white-space: nowrap;
+}
+.mx-pill {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 999px;
+    white-space: nowrap;
+    &.is-pass {
+        color: #0a6a4b;
+        background: #dcf5ea;
+    }
+    &.is-fail {
+        color: #a12a2a;
+        background: #fde4e4;
+    }
+}
+.mx-progresslist {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background: $mx-card;
+    border: 1.5px solid rgba($mx-grad-a, 0.22);
+    border-radius: 0.75rem;
+}
+.mx-prow {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) 9rem;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1rem;
+    & + & {
+        border-top: 1px solid rgba($mx-grad-a, 0.12);
+    }
+}
+.mx-prow-name {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: $mx-foreground;
+}
+.mx-prow-bar.progress {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba($mx-grad-a, 0.15);
+    .progress-bar {
+        background: linear-gradient(90deg, $mx-grad-a, $mx-grad-b);
+    }
+}
+.mx-prow-text {
+    font-size: 0.8125rem;
+    text-align: right;
+    color: $mx-foreground;
+}
+@include media-breakpoint-down(lg) {
+    .mx-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@include media-breakpoint-down(sm) {
+    .mx-kpis {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    .mx-prow {
+        grid-template-columns: 1fr;
+        gap: 0.375rem;
+    }
+    .mx-prow-text {
+        text-align: left;
+    }
+}
+
+// ---- Admin Dashboard extras ----
+.mx-quicklinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    .btn i {
+        margin-right: 0.35rem;
+        color: $mx-primary;
+    }
+}
+.mx-results {
+    th.mx-num,
+    td.mx-num {
+        text-align: right;
+        white-space: nowrap;
+    }
+    a.mx-res-test {
+        color: $mx-foreground;
+        &:hover {
+            color: $mx-primary;
+        }
+    }
+    .mx-res-action .mx-open + .mx-open {
+        margin-left: 1rem;
+    }
+}
+.mx-pill.is-muted {
+    margin-left: 0.5rem;
+    color: $mx-muted-fg;
+    background: rgba($mx-muted-fg, 0.12);
+}

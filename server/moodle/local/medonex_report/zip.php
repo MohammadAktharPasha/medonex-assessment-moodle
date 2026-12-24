@@ -15,6 +15,7 @@
  */
 
 require_once(__DIR__ . '/../../config.php');
+require_once($CFG->libdir . '/filelib.php');
 
 $quizid = optional_param('quizid', 0, PARAM_INT);
 $full = optional_param('full', 0, PARAM_BOOL);

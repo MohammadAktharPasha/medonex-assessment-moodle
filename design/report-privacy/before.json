@@ -1,0 +1,53 @@
+{
+    "quizzes": {
+        "1": {
+            "reviewattempt": 69888,
+            "reviewcorrectness": 4352,
+            "reviewrightanswer": 4352,
+            "reviewspecificfeedback": 4352,
+            "reviewgeneralfeedback": 4352
+        },
+        "2": {
+            "reviewattempt": 69888,
+            "reviewcorrectness": 4352,
+            "reviewrightanswer": 4352,
+            "reviewspecificfeedback": 4352,
+            "reviewgeneralfeedback": 4352
+        },
+        "3": {
+            "reviewattempt": 69888,
+            "reviewcorrectness": 4352,
+            "reviewrightanswer": 4352,
+            "reviewspecificfeedback": 4352,
+            "reviewgeneralfeedback": 4352
+        },
+        "4": {
+            "reviewattempt": 69888,
+            "reviewcorrectness": 4352,
+            "reviewrightanswer": 4352,
+            "reviewspecificfeedback": 4352,
+            "reviewgeneralfeedback": 4352
+        },
+        "5": {
+            "reviewattempt": 69888,
+            "reviewcorrectness": 4352,
+            "reviewrightanswer": 0,
+            "reviewspecificfeedback": 0,
+            "reviewgeneralfeedback": 0
+        },
+        "6": {
+            "reviewattempt": 69888,
+            "reviewcorrectness": 4352,
+            "reviewrightanswer": 0,
+            "reviewspecificfeedback": 0,
+            "reviewgeneralfeedback": 0
+        }
+    },
+    "defaults": {
+        "reviewattempt": 69904,
+        "reviewcorrectness": 69904,
+        "reviewrightanswer": 69904,
+        "reviewspecificfeedback": 69904,
+        "reviewgeneralfeedback": 69904
+    }
+}
